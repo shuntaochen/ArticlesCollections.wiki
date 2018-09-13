@@ -7,4 +7,4 @@ Welcome to the ArticlesCollections wiki!
 [Flask Chinese Manual](http://www.pythondoc.com/flask/index.html)
 4. EF core many to many code first db initialization[EFCoreMany to many](https://github.com/Sampath-Lokuge/EfCoreManyToMany)
 5. OAuth&OpenId integration with .Net core[OAuth&OpenId WeChat,QQ,WeiBo,FB,etc](https://github.com/seven1986/OAuthLogin.AspNetCore)
-6. SSH command to push folder remotely to a ssh server: scp -r localFolder user@serverNameOrIP:RemoteFolder 
+6. SSH command to push folder remotely to an ssh server: scp -r localFolder user@serverNameOrIP:RemoteFolder 
