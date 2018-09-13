@@ -5,3 +5,4 @@ Welcome to the ArticlesCollections wiki!
 [IIS 502.5 .net core publish](https://www.cnblogs.com/qiywtc/p/7923261.html)
 3. Python Flask documentation
 [Flask Chinese Manual](http://www.pythondoc.com/flask/index.html)
+4. EF core many to many code first db initialization[many to many](https://github.com/Sampath-Lokuge/EfCoreManyToMany)
