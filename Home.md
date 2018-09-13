@@ -1,6 +1,6 @@
 Welcome to the ArticlesCollections wiki!
 1. .Net core jwt auth integration:
-[JWT.Netcore auth integration with different client js libs](http://jasonwatmore.com/post/2018/08/14/aspnet-core-21-jwt-authentication-tutorial-with-example-api)
+[JWT.Netcore auth integration with different client js libs](http://jasonwatmore.com/post/2018/08/14/aspnet-core-21-jwt-authentication-tutorial-with-example-api)[code](https://github.com/cornflourblue/aspnet-core-jwt-authentication-api)
 2. .net core publish IIS 502.5 solution
 [IIS 502.5 .net core publish](https://www.cnblogs.com/qiywtc/p/7923261.html)
 3. Python Flask documentation
