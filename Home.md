@@ -6,3 +6,4 @@ Welcome to the ArticlesCollections wiki!
 3. Python Flask documentation
 [Flask Chinese Manual](http://www.pythondoc.com/flask/index.html)
 4. EF core many to many code first db initialization[Many to many](https://github.com/Sampath-Lokuge/EfCoreManyToMany)
+5. OAuth&OpenId integration with .Net core[OAuth&OpenId](https://github.com/seven1986/OAuthLogin.AspNetCore)
