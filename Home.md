@@ -9,3 +9,4 @@ Welcome to the ArticlesCollections wiki!
 5. OAuth&OpenId integration with .Net core[OAuth&OpenId WeChat,QQ,WeiBo,FB,etc](https://github.com/seven1986/OAuthLogin.AspNetCore)
 6. SSH command to push folder remotely to an ssh server: <font color="red">**scp -r localFolder user@serverNameOrIP:RemoteFolder**</font>
 7. Html5 Javascript clone dom node: <font color=red>**document.getElementById(id).cloneNode(true)**</font>
+8. Html5 Drag&Drop api: draggable, ondragstart, ondragover, ondrop: event;
