@@ -8,3 +8,4 @@ Welcome to the ArticlesCollections wiki!
 4. EF core many to many code first db initialization[EFCoreMany to many](https://github.com/Sampath-Lokuge/EfCoreManyToMany)
 5. OAuth&OpenId integration with .Net core[OAuth&OpenId WeChat,QQ,WeiBo,FB,etc](https://github.com/seven1986/OAuthLogin.AspNetCore)
 6. SSH command to push folder remotely to an ssh server: <font color="red">**scp -r localFolder user@serverNameOrIP:RemoteFolder**</font>
+7. Html5 Javascript clone dom node: **document.getElementById(id).cloneNode(true)**
