@@ -11,3 +11,4 @@ Welcome to the ArticlesCollections wiki!
 7. Html5 Javascript clone dom node: <font color=red>**document.getElementById(id).cloneNode(true)**</font>
 8. Html5 Drag&Drop api: **draggable, ondragstart, ondragover, ondrop: event.dataTransfer**;
 9. VSCode auto format .js .vue on save: [VSCode auto format js or vue on save](http://www.ptbird.cn/vscode-autosave-eslint-support-vue.html)
+10. Frontend Ajax naming shortcut: **request with payload, response with payback**
