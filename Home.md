@@ -13,3 +13,4 @@ Welcome to the ArticlesCollections wiki!
 9. VSCode auto format .js .vue on save: [VSCode auto format js or vue on save](http://www.ptbird.cn/vscode-autosave-eslint-support-vue.html)
 10. Frontend Ajax naming shortcut: **request with payload, response with payback**
 11. VueJs component inside functions should use annoymous method but not arrow method, because arrow method context points to current scope, but component method context is changed **use somemethod(){} or somemethod:function(){} in vue js but not somemethod:()=>{}, the second one won't work**
+12. Npm using Stylus for styling: **[Stylus documentation](https://www.zhangxinxu.com/jq/stylus/keyframes.php) **
