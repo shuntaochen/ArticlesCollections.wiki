@@ -15,4 +15,4 @@ Welcome to the ArticlesCollections wiki!
 11. VueJs component inside functions should use annoymous method but not arrow method, because arrow method context points to current scope, but component method context is changed **use somemethod(){} or somemethod:function(){} in vue js but not somemethod:()=>{}, the second one won't work**
 12. Npm using Stylus for styling: [Stylus documentation](https://www.zhangxinxu.com/jq/stylus/keyframes.php) | [En](http://stylus-lang.com/docs/variables.html)
 13. Html5 Npm Pug templating: [Pug documentation](https://pugjs.org/zh-cn/api/reference.html)
-14. Vuejs using element-UI, import Switch component should adopt an alias for Switch since Switch is a grammar preserved keyword **In component section: use Kaiguan:Switch to give alias name**
+14. Vuejs using element-UI, import Switch component should adopt an alias for Switch since Switch is a grammar preserved keyword **In component section: use *Kaiguan:Switch* to give alias name**
