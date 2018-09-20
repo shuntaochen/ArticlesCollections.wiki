@@ -18,3 +18,4 @@ Welcome to the ArticlesCollections wiki!
 14. Vuejs using element-UI, import Switch component should adopt an alias for Switch since Switch is a grammar preserved keyword **In component section: use *Kaiguan:Switch* to give alias name**
 15. Element-UI documentation [Element-UI V2.4.7](http://element-cn.eleme.io/#/zh-CN/component/switch)
 16. Search form section, should use **display:flex, row-reverse, justify-content:space-between** to layout items,this looks tidy
+17. Axios-mock-adapter, integration of axios with mockjs for client mock [Axios-mock-adapter How to use](https://segmentfault.com/a/1190000009464850)
