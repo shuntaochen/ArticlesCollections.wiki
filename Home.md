@@ -20,3 +20,4 @@ Welcome to the ArticlesCollections wiki!
 16. Search form section, should use **display:flex, row-reverse, justify-content:space-between** to layout items,this looks tidy
 17. Front end mock using Axios, integration of axios with mockjs for client mock [Axios-mock-adapter How to use](https://segmentfault.com/a/1190000009464850)
 18. Vuejs property binding can be shortcuted as :model to store and dual-way binding is v-model
+**Never look back unless you are planning to go that way.**
