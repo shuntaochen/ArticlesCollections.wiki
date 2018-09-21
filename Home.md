@@ -24,4 +24,4 @@ Welcome to the ArticlesCollections wiki!
 19. Mockjs documentation [MockJs documentation](http://mockjs.com/examples.html)
 20. VueJs watch method call action method not successful, better write methods in triggers.
 21. NuxtJs cross-domain using MockJs for mocking [Using Nuxt reverse proxy](https://segmentfault.com/a/1190000010815403)
-22. When using VueX, should use computed property getter and setter to map and change state in Vuex Store
+22. When using VueX, should use computed property getter and setter to map and change state in Vuex Store, getters can call mapped mutations to modify state
