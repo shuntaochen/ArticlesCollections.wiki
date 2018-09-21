@@ -23,3 +23,4 @@ Welcome to the ArticlesCollections wiki!
 ***Never look back unless you are planning to go that way.***
 19. Mockjs documentation [MockJs documentation](http://mockjs.com/examples.html)
 20. VueJs watch method call action method not successful, better write methods in triggers.
+21. NuxtJs cross-domain using MockJs for mocking [Using Nuxt reverse proxy](https://segmentfault.com/a/1190000010815403)
