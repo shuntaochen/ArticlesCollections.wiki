@@ -22,3 +22,4 @@ Welcome to the ArticlesCollections wiki!
 18. Vuejs property binding can be shortcuted as :model to store and dual-way binding is v-model
 ***Never look back unless you are planning to go that way.***
 19. Mockjs documentation [MockJs documentation](http://mockjs.com/examples.html)
+20. VueJs watch method call action method not successful, better write methods in triggers.
