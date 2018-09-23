@@ -24,3 +24,4 @@ Welcome to the ArticlesCollections wiki!
 20. VueJs watch method call action method not successful, better write methods in triggers.
 21. NuxtJs cross-domain using MockJs for mocking [Using Nuxt reverse proxy](https://segmentfault.com/a/1190000010815403)
 22. When using VueX, should use computed property getter and setter to map and change state in Vuex Store, getters can call mapped mutations to modify state[VueX store state and form interaction ](https://vuex.vuejs.org/zh/guide/forms.html)
+23. Escape character ca be used in regs for and search start: **UserMacBook-Air:~ auser$ ls -a|grep "^\.[a-zA-Z]"**
