@@ -5,3 +5,5 @@
 5. NodeJs [Official Chinese](http://nodejs.cn/api/net.html)
 6. Linux [Official Docs](https://www.linux.org/docs/)
 7. Python [Official Docs Python3](https://docs.python.org/3/)
+8. C# [Official](https://docs.microsoft.com/zh-cn/dotnet/csharp/programming-guide/)
+10. Dotnetcore [Official](https://www.microsoft.com/net/learn/dotnet/hello-world-tutorial)
