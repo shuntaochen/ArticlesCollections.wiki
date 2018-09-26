@@ -1,1 +1,1 @@
-Enlarge your copacity!
+Enlarge your capacity!
