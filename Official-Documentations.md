@@ -15,4 +15,4 @@
 16. VS Code [Official](https://code.visualstudio.com/docs)
 17. T4 [Official](https://msdn.microsoft.com/zh-cn/library/bb126445.aspx)
 18. MockJs [Official](http://mockjs.com/)
-19. Salesforce [Official](https://developer.salesforce.com/)
+19. Salesforce [Official](https://developer.salesforce.com/) [Chinese](https://www.salesforce.com/cn/products/platform/overview/)
