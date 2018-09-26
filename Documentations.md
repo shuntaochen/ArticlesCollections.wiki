@@ -11,3 +11,4 @@
 12. Nuxt [Official](https://nuxtjs.org/guide/installation)
 13. Vue [Official](https://cn.vuejs.org/v2/guide/)
 14. React [Official](https://reactjs.org/docs/getting-started.html)
+15. Entity Framework [Official](https://docs.microsoft.com/zh-cn/ef/core/)
