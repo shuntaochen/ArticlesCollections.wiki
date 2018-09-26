@@ -28,3 +28,4 @@ Welcome to the ArticlesCollections wiki!
 24. Reserve number 0 for status fields in enum, specify accurate number for each, but leave default for all for convenience of requests
 25. Visual Studio DEBUG macro can be configured in project file, can be judged in code
 26. Automapper mapped types must not be interface but concrete class
+27. MongoDb Filter Eq, use & for meeting all connected conditions
