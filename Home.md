@@ -29,3 +29,4 @@ Welcome to the ArticlesCollections wiki!
 25. Visual Studio DEBUG macro can be configured in project file, can be judged in code
 26. Automapper mapped types must not be interface but concrete class
 27. MongoDb Filter Eq, use & for meeting all connected conditions
+28. Javascript arrow method, asyc should be before passing params
