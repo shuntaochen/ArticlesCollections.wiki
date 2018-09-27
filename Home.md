@@ -30,7 +30,7 @@ Welcome to the ArticlesCollections wiki!
 26. Automapper mapped types must not be interface but concrete class
 27. MongoDb Filter Eq, use & for meeting all connected conditions
 28. Javascript arrow method, asyc should be before passing params **async ()=>{}**
-29. A Vue Component customized event way:
+29. A Vue Component EventBus customized event way:
  ```
  Vue.component('child', {
       props: ['value'],
