@@ -44,3 +44,8 @@ Welcome to the ArticlesCollections wiki!
     })
 ```
 30. AutoMapper mapping configuration only requires mapping dual-way for both types, no need for extra List<type> mapping, it can map automatically.
+31. CentOS open port command: 
+```
+firewall-cmd --zone=public --add-port=80/tcp --permanent    
+firewall-cmd --reload
+```
