@@ -49,3 +49,7 @@ Welcome to the ArticlesCollections wiki!
 firewall-cmd --zone=public --add-port=80/tcp --permanent    
 firewall-cmd --reload
 ```
+32. Docker enter bash of certain container: 
+```
+docker exec -it containerID bash
+```
