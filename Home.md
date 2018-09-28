@@ -42,3 +42,5 @@ Welcome to the ArticlesCollections wiki!
         }
       }
     })
+
+30. AutoMapper mapping configuration only requires mapping dual-way for both types, no need for extra List<type> mapping, it can map automatically.
