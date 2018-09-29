@@ -55,3 +55,12 @@ docker exec -it containerID bash
 ```
 33. A template website [Find Frontend styling samples](http://www.cssmoban.com)
 34. Linux guardian process [Guardian Process](https://www.cnblogs.com/Flychown/p/6874252.html)
+35. EFCore Migrator 
+```
+                var appConfig = AppConfigurations.Get(Web.WebContentDirectoryFinder.CalculateContentRootFolder());
+                DbContextOptionsBuilder<ReadDbContext> builder = new DbContextOptionsBuilder<ReadDbContext>();
+                builder.UseMySql(appConfig["ConnectionStrings:defaultRead"]);
+                var db1 = new ReadDbContext(builder.Options);
+                db1.Database.EnsureCreated();
+                db1.SaveChanges();
+```
