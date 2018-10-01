@@ -64,3 +64,4 @@ docker exec -it containerID bash
                 db1.Database.EnsureCreated();
                 db1.SaveChanges();
 ```
+36. Digesting Pub-Sub pattern, sub=> (store handlers and eventmsg in collection), pub=> (search collection for handlers and trigger), sub goes first, pub is the trigger one.
