@@ -21,4 +21,4 @@
 22. Git [Chinese](https://git-scm.com/book/zh/v2)
 23. BPMN [Official](http://www.bpmn.org/)
 24. Maven [Official](http://maven.apache.org/guides/getting-started/maven-in-five-minutes.html) 
-25. Maven packages[Repository](https://mvnrepository.com/artifact/io.joynr.java.core/clustercontroller-inprocess-runtime/1.6.0)
+25. Maven packages [Repository](https://mvnrepository.com/artifact/io.joynr.java.core/clustercontroller-inprocess-runtime/1.6.0)
