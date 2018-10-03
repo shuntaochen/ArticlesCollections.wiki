@@ -68,3 +68,4 @@ docker exec -it containerID bash
 37. To see all running processes, use **"ps -u root"** 
 38. To run a service, use **"systemctl start aservice"**
 39. To see traffic, use **"netstat -an"**
+40. To create a maven project, use "mvn archetype:generate"
