@@ -66,3 +66,5 @@ docker exec -it containerID bash
 ```
 36. Digesting Pub-Sub pattern, sub=> (store handlers and eventmsg in collection), pub=> (search collection for handlers and trigger), sub goes first, pub is the trigger one.
 37. To see all running processes, use **"ps -u root"** 
+38. To run a service, use **"systemctl start aservice"**
+39. To see traffic, use **"netstat -an"**
