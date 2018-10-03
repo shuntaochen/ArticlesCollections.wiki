@@ -69,3 +69,5 @@ docker exec -it containerID bash
 38. To run a service, use **"systemctl start aservice"**
 39. To see traffic, use **"netstat -an"**
 40. To create a maven project, use **"mvn archetype:generate"**
+41. Mysql command to connect, use **"mysql -h192.168.2.102 -p3306 -uroot -p"**
+42. Docker rename an image, use **"docker tag oneimage taggedname"**
