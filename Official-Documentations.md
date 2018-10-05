@@ -22,3 +22,4 @@
 23. BPMN [Official](http://www.bpmn.org/)
 24. Maven [Official](http://maven.apache.org/guides/getting-started/maven-in-five-minutes.html) 
 25. Maven packages [Repository](https://mvnrepository.com/artifact/io.joynr.java.core/clustercontroller-inprocess-runtime/1.6.0)
+26. Gradle [Official](https://docs.gradle.org/current/userguide/installation.html)
