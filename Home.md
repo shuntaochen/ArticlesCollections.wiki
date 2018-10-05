@@ -71,3 +71,4 @@ docker exec -it containerID bash
 40. To create a maven project, use **"mvn archetype:generate"**
 41. Mysql command to connect, use **"mysql -h192.168.2.102 -p3306 -uroot -p"**
 42. Docker rename an image, use **"docker tag oneimage taggedname"**
+43. Setting up linux environment variables [Environment variables](https://jingyan.baidu.com/article/a3f121e4b5e848fc9052bbf3.html)
