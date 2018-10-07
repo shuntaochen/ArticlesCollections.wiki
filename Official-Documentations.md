@@ -24,4 +24,4 @@
 25. Maven packages [Repository](https://mvnrepository.com/artifact/io.joynr.java.core/clustercontroller-inprocess-runtime/1.6.0)
 26. Gradle [Official](https://docs.gradle.org/current/userguide/installation.html)
 27. Ant [Official](http://ant.apache.org/manual/index.html)
-28. Swift [Official](https://developer.apple.com/swift/blog/)
+28. Swift [Official Blog](https://developer.apple.com/swift/blog/) [Documentation](https://swift.org/documentation/#the-swift-programming-language)
