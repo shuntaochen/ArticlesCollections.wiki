@@ -28,3 +28,4 @@
 29. [IOS official development library](https://developer.apple.com/documentation/uikit/about_app_development_with_uikit)
 30. [Android Official Doc](https://developer.android.google.cn/docs/)
 31. [Java](https://docs.oracle.com/en/java/javase/11/)
+32. ECMA Script 6 [Doc](http://es6-features.org/#TypedArrays)
