@@ -72,3 +72,4 @@ docker exec -it containerID bash
 41. Mysql command to connect, use **"mysql -h192.168.2.102 -p3306 -uroot -p"**
 42. Docker rename an image, use **"docker tag oneimage taggedname"**
 43. Setting up linux environment variables [Environment variables](https://jingyan.baidu.com/article/a3f121e4b5e848fc9052bbf3.html)
+44. .Net Core Practices [Demos](https://github.com/catcherwong/Demos)
