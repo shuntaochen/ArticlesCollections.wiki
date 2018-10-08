@@ -31,3 +31,4 @@
 32. ECMA Script 6 [Doc](http://es6-features.org/#TypedArrays)
 33. Learn C [C Tutorial](https://www.learn-c.org/)
 34. CPlusPlus [CPP Tutorial](http://www.cplusplus.com/doc/tutorial/)
+35. .Net Core Practices [Demos](https://github.com/catcherwong/Demos)
