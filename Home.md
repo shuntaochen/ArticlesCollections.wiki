@@ -74,3 +74,4 @@ docker exec -it containerID bash
 43. Setting up linux environment variables [Environment variables](https://jingyan.baidu.com/article/a3f121e4b5e848fc9052bbf3.html)
 44. .Net Core Practices [Demos](https://github.com/catcherwong/Demos)
 45. Using **"nohup dotnet run &"** command on Linux to run a command in background, and continue input
+46. Using **"unzip xx.zip/ zip -r xx.zip"** to deal with .zip files
