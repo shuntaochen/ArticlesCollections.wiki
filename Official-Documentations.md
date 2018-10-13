@@ -32,3 +32,4 @@
 33. Learn C [C Tutorial](https://www.learn-c.org/)
 34. CPlusPlus [CPP Tutorial](http://www.cplusplus.com/doc/tutorial/)
 35. On windows: [Running Docker and Kubernetes](http://dockone.io/article/8136)
+36. Difference among docker, docker-compose, kubernetes [Comparison](https://stackshare.io/stackups/docker-compose-vs-docker-swarm-vs-kubernetes)
