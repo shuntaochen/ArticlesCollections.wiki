@@ -75,3 +75,7 @@ docker exec -it containerID bash
 44. .Net Core Practices [Demos](https://github.com/catcherwong/Demos)
 45. Using **"nohup dotnet run &"** command on Linux to run a command in background, and continue input
 46. Using **"unzip xx.zip/ zip -r xx.zip"** to deal with .zip files
+47. Pass current user and permission to docker jenkins container and run : 
+```
+docker run -d -v /root/jenkins:/var/jenkins_home -u 0 -P --name jenkins-server jenkins
+```
