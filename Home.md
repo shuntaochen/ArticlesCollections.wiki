@@ -79,3 +79,4 @@ docker exec -it containerID bash
 ```
 docker run -d -v /root/jenkins:/var/jenkins_home -u 0 -P --name jenkins-server jenkins
 ```
+48. Remember to use **curl http://address** to test if an address is working on linux
