@@ -82,3 +82,7 @@ docker run -d -v /root/jenkins:/var/jenkins_home -u 0 -P --name jenkins-server j
 48. Remember to use **curl http://address** to test if an address is working on linux
 49. Sometimes, restarting docker service solves a lot of problems, then restart the containers
 50. Gitlab find webhooks menu item: [Under Setting->Integrations](https://blog.csdn.net/qq_33547169/article/details/83011029)
+51. Docker run gitlab image
+```
+docker run --detach --hostname somesite.cn --publish 9443:443 --publish 9080:80 --publish 9022:22 --name localGitlab --restart always --volume ~/gitlab_home:/etc/gitlab --volume ~/gitlab_home/logs:/var/log/gitlab --volume ~/gitlab_home/data:/var/opt/gitlab gitlab/gitlab-ce:latest
+```
