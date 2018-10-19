@@ -86,3 +86,16 @@ docker run -d -v /root/jenkins:/var/jenkins_home -u 0 -P --name jenkins-server j
 ```
 docker run --detach --hostname somesite.cn --publish 9443:443 --publish 9080:80 --publish 9022:22 --name localGitlab --restart always --volume ~/gitlab_home:/etc/gitlab --volume ~/gitlab_home/logs:/var/log/gitlab --volume ~/gitlab_home/data:/var/opt/gitlab gitlab/gitlab-ce:latest
 ```
+52. Linux schedule tasks:
+```
+#periodically run
+ crontab -e
+#at time use
+[root@bogon ~]# at now+5 minutes    
+    at> /usr/bin/wall < /etc/motd    做一个广播，把etc/motd 文件广播出去    
+    at>                   可以继续写其它的计划    
+    at> <EOT>    
+    job 2 at 2012-05-20 13:43      ctrl+d保存计划并退出
+#manually start a task
+[root@bogon ~]# /etc/rc.d/init.d/atd start
+```
