@@ -89,7 +89,7 @@ docker run --detach --hostname somesite.cn --publish 9443:443 --publish 9080:80 
 52. Linux schedule tasks:
 ```
 #periodically run
- crontab -e
+[root@bogon ~]# crontab -e
 #at time use
 [root@bogon ~]# at now+5 minutes    
     at> /usr/bin/wall < /etc/motd    做一个广播，把etc/motd 文件广播出去    
