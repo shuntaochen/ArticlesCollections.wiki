@@ -100,3 +100,4 @@ docker run --detach --hostname somesite.cn --publish 9443:443 --publish 9080:80 
 [root@bogon ~]# /etc/rc.d/init.d/atd start
 ```
 53. After Jenkins git is all set up, remember to clone once to add the host to known hosts.
+54. Jwt, read claims from user identity [Read claims of things like permissions](https://stackoverflow.com/questions/40290455/cant-get-claims-from-jwt-token-with-asp-net-core)
