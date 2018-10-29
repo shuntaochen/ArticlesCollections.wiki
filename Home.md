@@ -103,4 +103,4 @@ docker run --detach --hostname somesite.cn --publish 9443:443 --publish 9080:80 
 54. Jwt, read claims from user identity [Read claims of things like permissions](https://stackoverflow.com/questions/40290455/cant-get-claims-from-jwt-token-with-asp-net-core)
 55. ***Abp PermissionChecker customization, just create one and put it in injection container, application service will have it injected on runtime.***
 56. CQRS When to and when not to [Introduction](https://www.codeproject.com/Articles/555855/Introduction-to-CQRS)
-57. Extend AbpSession to get more in project .core, IABPSession and IPrincipleAccessor can be injected from IOC container (Linke)[https://www.jianshu.com/p/f8f56c611170?utm_source=oschina-app]
+57. Extend AbpSession to get more in project .core, IABPSession and IPrincipleAccessor can be injected from IOC container [Link](https://www.jianshu.com/p/f8f56c611170?utm_source=oschina-app)
