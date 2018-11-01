@@ -106,4 +106,5 @@ docker run --detach --hostname somesite.cn --publish 9443:443 --publish 9080:80 
 57. Extend AbpSession to get more like permissions in project .core, IABPSession and IPrincipleAccessor can be injected from IOC container [Link](https://www.jianshu.com/p/f8f56c611170?utm_source=oschina-app)
 
 58. VSCode auto format javascript on save, open userSetting.json, and config the rules for prettier extension.
-59. Do note reference recursively changing member to construct another field in recursion, remember to backup the changing field first.
+59. Do not reference recursively changing member to construct another field in recursion, remember to backup the changing field first.
+60. Do not use Chinese in path when deploying on Windows Server, and use back slash for path for paths on Windows server but slash for reletave path.
