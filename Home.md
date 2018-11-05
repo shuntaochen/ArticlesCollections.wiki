@@ -109,3 +109,9 @@ docker run --detach --hostname somesite.cn --publish 9443:443 --publish 9080:80 
 59. Do not reference recursively changing member to construct another field in recursion, remember to backup the changing field first.
 60. Do not use Chinese in path when deploying on Windows Server, and use back slash for path for paths on Windows server but slash for reletive path.
 61. In abp application service, if a temportary login is required, can use resolve abpsession, and use method to use certain user id to pass authorization.
+```
+IAbpSession se = IocManager.Instance.Resolve<IAbpSession>();
+ //assume we are logging in with admin, id is 0, no tenancy,this can pass authorization
+se.Use(null, 0);
+```
+62. Abp Caching naming summarize: use module namespace as cache name, use key&value pair for single cache item.
