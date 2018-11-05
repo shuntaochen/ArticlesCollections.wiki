@@ -114,4 +114,4 @@ IAbpSession se = IocManager.Instance.Resolve<IAbpSession>();
  //assume we are logging in with admin, id is 0, no tenancy,this can pass authorization
 se.Use(null, 0);
 ```
-62. Abp Caching naming summarize: use module namespace as cache name, use key&value pair for single cache item.
+62. Abp Caching naming summarize: use module namespace as cache name, use key&value pair for single cache item, make sure we reuse the cached item
