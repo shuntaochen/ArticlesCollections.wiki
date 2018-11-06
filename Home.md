@@ -136,5 +136,6 @@ se.Use(null, 0);
 ```
 66. C# Compiling a single file like HttpModule or HttpHandler into dll, can use csc compiler
 ```
+csc.exe compiler location is ***C:\Windows\Microsoft.NET\Framework64\v4.0.30319***
 Csc /r:system.dll HelloWorld.cs
 ```
