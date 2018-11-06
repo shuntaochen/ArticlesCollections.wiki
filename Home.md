@@ -128,3 +128,9 @@ se.Use(null, 0);
         }
 ```
 64. In abp, if [DontWrapResult], add this to interface declaration.
+65. HttpModule is a module that is executed for every request, and HttpHandler is the end point of a request, like aspx handler, they must be registered in ***System.WebServer*** section in Web.config
+```
+<configuration>
+<system.webServer><modules><add name="HelloWorldModule" type="HelloWorldModule"/></modules></system.webServer>
+</configuration>
+```
