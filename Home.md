@@ -117,13 +117,14 @@ se.Use(null, 0);
 62. Abp Caching naming summarize: use module namespace as cache name, use key&value pair for single cache item, make sure we reuse the cached item
 63. Realizing downloading in C#, remember to set the headers, and use response.write, flush, end
 ```
-        private static void AddResponseHeaders()
+        private static void AddResponseHeadersToWriteFile(HttpResponse response)
         {
-            HttpContext.Current.Response.AddHeader("Content-Type", "text/xml;charset=UTF-8");
-            HttpContext.Current.Response.AddHeader("Content-Disposition", "attachment;filename=CodeShark.xml");
-            HttpContext.Current.Response.Write("<xml>ht</xml>");
-            HttpContext.Current.Response.Flush();
-            HttpContext.Current.Response.End();
+            response.AddHeader("Content-Type", "text/xml;charset=UTF-8");
+            response.AddHeader("Content-Disposition", "attachment;filename=CodeShark.xml");
+            response.Write("<xml>ht</xml>");
+            response.Flush();
+            response.End();
+
         }
 ```
 
