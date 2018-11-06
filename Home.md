@@ -134,3 +134,7 @@ se.Use(null, 0);
 <system.webServer><modules><add name="HelloWorldModule" type="HelloWorldModule"/></modules></system.webServer>
 </configuration>
 ```
+66. C# Compiling a single file like HttpModule or HttpHandler into dll, can use csc compiler
+```
+Csc /r:system.dll HelloWorld.cs
+```
