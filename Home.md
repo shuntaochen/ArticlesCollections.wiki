@@ -127,4 +127,4 @@ se.Use(null, 0);
 
         }
 ```
-
+64. In abp, if [DontWrapResult], add this to interface declaration.
