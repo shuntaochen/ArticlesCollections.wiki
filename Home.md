@@ -139,7 +139,7 @@ se.Use(null, 0);
 csc.exe the compiler location is ***C:\Windows\Microsoft.NET\Framework64\v4.0.30319***
 Csc /r:system.dll HelloWorld.cs
 ```
-67. Customizing my own web.config section
+67. Customizing web.config section
 ```
 public class NotFoundNoRedirectionOutput : ConfigurationSection
 {
@@ -160,6 +160,8 @@ public class NotFoundNoRedirectionOutput : ConfigurationSection
     }
 
 }
+  var noRedirectConfig = ConfigurationManager.GetSection("NotFoundNoRedirectionOutput")
+            as NotFoundNoRedirectionOutput;
   in web.config
   <section name="NotFoundNoRedirectionOutput" type="NotFoundNoRedirectionOutput" />
   <NotFoundNoRedirectionOutput NotFoundPathRoot="/ui" FileToWrite="~/ui/index.html" />
