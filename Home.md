@@ -166,3 +166,13 @@ public class NotFoundNoRedirectionOutput : ConfigurationSection
   <section name="NotFoundNoRedirectionOutput" type="NotFoundNoRedirectionOutput" />
   <NotFoundNoRedirectionOutput NotFoundPathRoot="/ui" FileToWrite="~/ui/index.html" />
 ```
+68. Web.config cross domain settings, in system.webserver section
+```
+<httpProtocol>
+<customHeaders>
+<add name="Access-Control-Allow-Origin" value="*"/>
+<add name="Access-Control-Allow-Methods" value="GET,POST,PUT,DELETE,OPTIONS"/>
+<add name="Access-Control-Allow-Headers" value="Content-Type"/>
+</customHeaders>
+</httpProtocol>
+```
