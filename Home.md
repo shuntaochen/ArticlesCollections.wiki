@@ -176,3 +176,14 @@ public class NotFoundNoRedirectionOutput : ConfigurationSection
 </customHeaders>
 </httpProtocol>
 ```
+69. Bootstraping Abp Framework, if I want to bootstrap abp framework from console program or some entry project, to launch an abp module, use below
+```
+var bootstrapper = AbpBootstrapper.Create<RedisTestModule>();
+
+bootstrapper.IocManager.IocContainer.AddFacility<LoggingFacility>(f =>
+                f.UseAbpLog4Net().WithConfig("log4net.config"));
+
+bootstrapper.Initialize();
+            
+var remoteEventBus=bootstrapper.IocManager.Resolve<IRemoteEventBus>();
+```
