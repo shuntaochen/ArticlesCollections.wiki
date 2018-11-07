@@ -207,4 +207,4 @@ var remoteEventBus=bootstrapper.IocManager.Resolve<IRemoteEventBus>();
         }
     }
 ```
-70. Can specify where arguments come from in webapi method, but in ABP, the arguments from client, which are symbolised as parameters comes from URL query part, a Url is the link of the address except host and port, but a Uri is the whole link. RawUrl most often represents the Url and Query.
+70. Can specify where arguments come from in webapi method, but in ABP, the arguments from client, which are symbolised as parameters come from URL query part, a Url is the link of the address except host and port, but a Uri is the whole link. RawUrl most often represents the Url and Query.
