@@ -186,4 +186,24 @@ bootstrapper.IocManager.IocContainer.AddFacility<LoggingFacility>(f =>
 bootstrapper.Initialize();
             
 var remoteEventBus=bootstrapper.IocManager.Resolve<IRemoteEventBus>();
+//A module looks like below:
+    [DependsOn(typeof(AbpRemoteEventBusRedisModule))]
+    public class RedisTestModule : AbpModule
+    {
+        public override void Initialize()
+        {
+            IocManager.RegisterAssemblyByConvention(typeof(RedisTestModule).GetAssembly());
+        }
+
+        public override void PostInitialize()
+        {
+            Configuration.Modules.RemoteEventBus().UseRedis().Configure(setting =>
+            {
+                var a = ConfigurationManager.ConnectionStrings;
+                setting.Server = "127.0.0.1:6379,password=123456,connectTimeout=1000,connectRetry=1,syncTimeout=10000";
+            });
+
+            Configuration.Modules.RemoteEventBus().AutoSubscribe();
+        }
+    }
 ```
