@@ -38,3 +38,17 @@
 39. Workflow-core [CTOLib..:),I like the name,aha](https://github.com/danielgerlag/workflow-core)
 40. VsCode tutorial for Java [Java tutorial](https://code.visualstudio.com/docs/languages/java)
 41. Windows Workflow [Developer's introduction](https://msdn.microsoft.com/en-us/library/ee342461.aspx)
+42. Serializing HttpRequest to params JObject
+```
+        public static JObject ToJObject(this HttpRequest request)
+        {
+            var ret = new JObject();
+            for (int i = 0; i < request.Params.Count; i++)
+            {
+                var item = request.Params[i];
+                ret[request.Params.Keys[i].ToString()] = item.ToString();
+
+            }
+            return ret;
+        }
+```
