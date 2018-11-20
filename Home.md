@@ -231,3 +231,4 @@ docker logs -f ${containerIdOrName}
 ```
 docker run --net=host ...
 ```
+75. Apt-get update in docker container, apt-get install vim 
