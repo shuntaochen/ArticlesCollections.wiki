@@ -227,3 +227,7 @@ var remoteEventBus=bootstrapper.IocManager.Resolve<IRemoteEventBus>();
 ```
 docker logs -f ${containerIdOrName}
 ```
+74. Docker visit ports of host
+```
+docker run --net=host ...
+```
