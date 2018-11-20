@@ -223,3 +223,7 @@ var remoteEventBus=bootstrapper.IocManager.Resolve<IRemoteEventBus>();
         }
 ```
 72. Dockerize dotnet core [Doc](https://docs.docker.com/engine/examples/dotnetcore/#create-a-dockerfile-for-an-aspnet-core-application), ps: vs support for docker is cool, generating all those files fast, may need move the dockerfile
+73. Inspecting docker container logs if a container is not starting correctly
+```
+docker logs -f ${containerIdOrName}
+```
