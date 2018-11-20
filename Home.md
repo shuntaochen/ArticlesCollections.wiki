@@ -233,3 +233,22 @@ docker run --net=host ...
 ```
 75. Apt-get update in docker container, apt-get install vim 
 76. Docker visits [Subnet](https://blog.csdn.net/lixinyuan1213/article/details/80302495)
+77. Docker compose, set networkmode host to visit outer services like db
+```
+version: '3.4'
+
+services:
+  ep.usercenter.migrator:
+    image: ${DOCKER_REGISTRY}epusercentermigrator
+    build:
+      context: .
+      dockerfile: src/EP.UserCenter.Migrator/Dockerfile
+
+
+  ep.usercenter.webapi:
+    image: ${DOCKER_REGISTRY}epusercenterwebapi
+    build:
+      context: .
+      dockerfile: src/EP.UserCenter.WebApi/Dockerfile
+    network_mode: "host"
+```
