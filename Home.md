@@ -233,7 +233,7 @@ docker run --net=host ...
 ```
 75. Apt-get update in docker container, apt-get install vim 
 76. Docker visits [Subnet](https://blog.csdn.net/lixinyuan1213/article/details/80302495)
-77. Docker compose, set networkmode host to visit outer services like db
+77. Docker compose, set networkmode host to visit outer services like db, ***docker-compose up -d --build***
 ```
 version: '3.4'
 
