@@ -253,3 +253,4 @@ services:
     network_mode: "host"
 ```
 78. [Cmder](http://cmder.net/)
+79. [KendoUI PivotGrid](https://demos.telerik.com/kendo-ui/pivotgrid/index)
