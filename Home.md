@@ -254,3 +254,7 @@ services:
 ```
 78. [Cmder](http://cmder.net/)
 79. [KendoUI PivotGrid](https://demos.telerik.com/kendo-ui/pivotgrid/index)
+80. Linux get harddisks:
+```
+df -h
+```
