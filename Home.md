@@ -258,3 +258,4 @@ services:
 ```
 df -h
 ```
+81. HttpClient, cancel pending requests, async
