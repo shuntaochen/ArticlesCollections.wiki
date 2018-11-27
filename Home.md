@@ -259,3 +259,15 @@ services:
 df -h
 ```
 81. HttpClient, cancel pending requests, async
+82. Web.config seperate source using config source
+```
+<connectionStrings configSource="connectionStrings.config" />
+Another file:
+<?xml version="1.0" encoding="utf-8"?><connectionStrings>
+  <clear />
+  <add name="NWindConnectionString" connectionString="XpoProvider=SQLite;Data Source=|DataDirectory|\nwind.db; FailIfMissing=true; ReadOnly=true" />
+  <add name="ContactsConnectionString" connectionString="XpoProvider=SQLite;Data Source=|DataDirectory|\Contacts.db; FailIfMissing=true; ReadOnly=true" />
+  <add name="HomesConnectionString" connectionString="XpoProvider=SQLite;Data Source=|DataDirectory|\homes.db; FailIfMissing=true; ReadOnly=true" />
+  <add name="VehiclesDBConnectionString" connectionString="XpoProvider=SQLite;Data Source=|DataDirectory|\vehicles.db; FailIfMissing=true; ReadOnly=true" />
+</connectionStrings>
+```
