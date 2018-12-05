@@ -271,3 +271,20 @@ Another file:
   <add name="VehiclesDBConnectionString" connectionString="XpoProvider=SQLite;Data Source=|DataDirectory|\vehicles.db; FailIfMissing=true; ReadOnly=true" />
 </connectionStrings>
 ```
+83.Request to jobject
+```
+    public static class Extensions
+    {
+        public static JObject ToJObject(this HttpRequest request)
+        {
+            var ret = new JObject();
+            for (int i = 0; i < request.Params.Count; i++)
+            {
+                var item = request.Params[i];
+                ret[request.Params.Keys[i].ToString()] = item.ToString();
+
+            }
+            return ret;
+        }
+    }
+```
