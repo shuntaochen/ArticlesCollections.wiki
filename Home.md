@@ -288,3 +288,7 @@ Another file:
         }
     }
 ```
+84. @ in C# string handling: Cancel escape and support multiline; 
+```
+@"\{.*}"
+```
