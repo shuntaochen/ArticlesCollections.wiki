@@ -27,7 +27,7 @@
 28. Swift [Official Blog](https://developer.apple.com/swift/blog/) [Documentation](https://swift.org/documentation/#the-swift-programming-language)
 29. [IOS official development library](https://developer.apple.com/documentation/uikit/about_app_development_with_uikit)
 30. [Android Official Doc](https://developer.android.google.cn/docs/)
-31. [Java](https://docs.oracle.com/en/java/javase/11/)
+31. [Java](https://docs.oracle.com/en/java/javase/11/)  [Samples](http://www.runoob.com/java/java-examples.html)
 32. ECMA Script 6 [Doc](http://es6-features.org/#TypedArrays)
 33. Learn C [C Tutorial](https://www.learn-c.org/)
 34. CPlusPlus [CPP Tutorial](http://www.cplusplus.com/doc/tutorial/)
