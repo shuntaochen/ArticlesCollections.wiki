@@ -287,6 +287,19 @@ Another file:
             return ret;
         }
     }
+
+        public static JObject ToJobject(this string queryString)
+        {
+            var ret = new JObject();
+            if (string.IsNullOrEmpty(queryString)) return ret;
+            queryString.Split('&').ToList().ForEach(pair =>
+            {
+                var key = pair.Split('=')[0];
+                var value = pair.Split('=')[1];
+                ret[key] = value;
+            });
+            return ret;
+        }
 ```
 84. @ in C# string handling: Cancel escape and support multiline; 
 ```
