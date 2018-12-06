@@ -38,7 +38,7 @@
 39. Workflow-core [CTOLib..:),I like the name,aha](https://github.com/danielgerlag/workflow-core)
 40. VsCode tutorial for Java [Java tutorial](https://code.visualstudio.com/docs/languages/java)
 41. Windows Workflow [Developer's introduction](https://msdn.microsoft.com/en-us/library/ee342461.aspx)
-42. D[Docker commands](http://www.runoob.com/docker/docker-command-manual.html)|[Docker run](https://docs.docker.com/engine/reference/commandline/run/)
+42. [Docker commands](http://www.runoob.com/docker/docker-command-manual.html)|[Docker run](https://docs.docker.com/engine/reference/commandline/run/)
 43. Regular expression [Manual](http://www.runoob.com/regexp/regexp-syntax.html)
 44. Mondrian [Community](https://community.hitachivantara.com/docs/DOC-1009853) [Developers' Guide](https://mondrian.pentaho.com/documentation/developers_guide.php)
 45. [Jquery Pivot Table](https://pivottable.js.org/examples/)
