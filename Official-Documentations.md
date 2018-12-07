@@ -42,3 +42,4 @@
 43. Regular expression [Manual](http://www.runoob.com/regexp/regexp-syntax.html)
 44. Mondrian [Community](https://community.hitachivantara.com/docs/DOC-1009853) [Developers' Guide](https://mondrian.pentaho.com/documentation/developers_guide.php)
 45. [Jquery Pivot Table](https://pivottable.js.org/examples/)
+46. Escape string in different scenarios [Html,Xml,Url,String,RegularExpression，etc.](https://baike.baidu.com/item/%E8%BD%AC%E4%B9%89%E5%AD%97%E7%AC%A6/86397?fr=aladdin)
