@@ -311,4 +311,13 @@ Another file:
 env
 #show one environment variable
 echo $VARIABLE
+#Add environment variable
+export HADOOP_HOME=/home/Hadoop
+export PATH="/USR/PATH1:$PATH"
+#Permantly add user variables
+vim ~/.bashrc
+export ***
+#Permantly add variable for all users
+vim /etc/profile
+source /etc/profile
 ```
