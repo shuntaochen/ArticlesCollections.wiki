@@ -307,7 +307,7 @@ Another file:
 ```
 85. Linux show environment variables:
 ```
-#show env file
+#show env 
 env
 #show one environment variable
 echo $VARIABLE
