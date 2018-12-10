@@ -324,4 +324,6 @@ source /etc/profile
 ps -aux
 #java ps?
 jps
+#hostname
+hostname
 ```
