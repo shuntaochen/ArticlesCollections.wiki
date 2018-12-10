@@ -320,4 +320,8 @@ export ***
 #Permantly add variable for all users
 vim /etc/profile
 source /etc/profile
+#
+ps -aux
+#java ps?
+jps
 ```
