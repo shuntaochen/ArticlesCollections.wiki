@@ -336,3 +336,7 @@ d0:那个是数字0,删除光标所在到该行的最前面的一个字符
 x,X:x向后删除一个字符(相当于[del]按键),X向前删除一个字符(相当于[backspace]即退格键)
 nx:n为数字，连续向后删除n个字符
 ```
+86. Windows add path to path permantly by commandline
+```
+setx path "%path%;d:\Another\bin\"
+```
