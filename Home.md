@@ -343,3 +343,4 @@ setx path "%path%;d:\Another\bin\"
 start /d "c:\Program Files\Java\"
 #delete whole lien use ctrl+backspace Or ctrl+c to reinput
 ```
+87. Comparision between scoop and chocolatey [Cmder,Chocolatey,Scoop](https://blog.csdn.net/u013205877/article/details/78993311)
