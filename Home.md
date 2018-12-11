@@ -341,4 +341,5 @@ nx:n为数字，连续向后删除n个字符
 setx path "%path%;d:\Another\bin\"
 #open a directory with path including white space
 start /d "c:\Program Files\Java\"
+#delete whole lien use ctrl+backspace Or ctrl+c to reinput
 ```
