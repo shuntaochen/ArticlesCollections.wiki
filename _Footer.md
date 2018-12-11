@@ -1,2 +1,2 @@
 Enlarge your capacity!
-Friendly Links: [GitLabRoot9](http://caloch.cn:9080/)   [JenkinsAdmin3](http://caloch.cn:32771/)
+Friendly Links: [GitLab9Rot](http://caloch.cn:9080/)   [Jenkins3Adm](http://caloch.cn:32771/)
