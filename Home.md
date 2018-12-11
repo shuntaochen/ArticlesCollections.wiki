@@ -339,4 +339,6 @@ nx:n为数字，连续向后删除n个字符
 86. Windows add path to path permantly by commandline
 ```
 setx path "%path%;d:\Another\bin\"
+#open a directory with path including white space
+start /d "c:\Program Files\Java\"
 ```
