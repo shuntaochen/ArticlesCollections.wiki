@@ -344,3 +344,8 @@ start /d "c:\Program Files\Java\"
 #delete whole lien use ctrl+backspace Or ctrl+c to reinput
 ```
 87. Comparision between scoop and chocolatey [Cmder,Chocolatey,Scoop](https://blog.csdn.net/u013205877/article/details/78993311)
+88. Linux display disk usage and partitions
+```
+df -h
+fdisk -l
+```
