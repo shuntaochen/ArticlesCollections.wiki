@@ -349,7 +349,7 @@ start /d "c:\Program Files\Java\"
 df -h
 fdisk -l
 ```
-89. How to use git tag: Before pushing a commit, use"git tag -a 'v1.2' -m 'version 1.2 annotation'", then use "git push origin master, git push --tag", so, this this commit is taged with 'v1.2'
+89. How to use git tag: Before pushing a commit, use"git tag -a 'v1.2' -m 'version 1.2 annotation'", then use "git push origin master, git push --tag", so, this commit is tagged with 'v1.2'
 90. Docker image import and export, ***backup docker containers***
 ```
 docker ps -a
