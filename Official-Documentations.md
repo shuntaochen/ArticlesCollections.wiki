@@ -45,3 +45,4 @@
 46. Escape string in different scenarios [Html,Xml,Url,String,RegularExpression，etc.](https://baike.baidu.com/item/%E8%BD%AC%E4%B9%89%E5%AD%97%E7%AC%A6/86397?fr=aladdin)
 47. [IdeaJ default key shortcuts Official PDF](https://resources.jetbrains.com/storage/products/intellij-idea/docs/IntelliJIDEA_ReferenceCard.pdf)
 48. [DevExpress Reporting](https://documentation.devexpress.com/XtraReports/114093/Create-End-User-Reporting-Applications/Web-Reporting/ASP-NET-WebForms-Reporting/End-User-Report-Designer/GUI/Wizards/SQL-Data-Source-Wizard)
+49. [VS](http://visualstudioshortcuts.com/2017/)
