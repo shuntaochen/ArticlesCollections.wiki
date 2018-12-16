@@ -364,4 +364,14 @@ docker import {packageName}.tar
 docker login --username=cheergoivan registry.cn-hangzhou.aliyuncs.com
 cd ~/.docker
 cat config.json
+docker pull 注册服务器的仓库名/镜像名:Tag
+## 例如：
+# docker pull registry.hub.docker.com/ubuntu:latest
+# docker pull dl.dockerpool.com:5000/ubuntu
+docker images  # 查看本地镜像
+docker search  # 查找仓库中的镜像
+docker pull  # 下载仓库中的镜像到本地
+docker login  # 登录Docker registry
+docker push  # 推送镜像到Docker registry
+
 ```
