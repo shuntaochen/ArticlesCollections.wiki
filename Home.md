@@ -374,5 +374,6 @@ docker pull  # 下载仓库中的镜像到本地
 docker login  # 登录Docker registry
 docker push  # 推送镜像到Docker registry
 docker commit {ContainerId} {NewImageName}
+docker rmi -f {ImageTagName}
 
 ```
