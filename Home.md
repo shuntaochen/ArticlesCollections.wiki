@@ -398,3 +398,4 @@ docker rmi -f {ImageTagName}
         }
     }
 ```
+95. Docker login, if encounter errors, remember to use docker id to login other than email
