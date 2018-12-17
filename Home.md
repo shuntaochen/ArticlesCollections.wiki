@@ -377,3 +377,24 @@ docker commit {ContainerId} {NewImageName}
 docker rmi -f {ImageTagName}
 
 ```
+94. Permission class in C#
+```
+    public static class EPSolidPermissionNames
+    {
+        public const string Pages_Add = "add";
+
+        public const string Pages_Delete = "delete";
+
+        public const string Pages_Edit = "edit";
+
+        public static List<string> DefinedPermissions
+        {
+            get
+            {
+                var ret = new List<string>();
+                typeof(EPSolidPermissionNames).GetFields().Where(a => a.IsStatic && a.FieldType == typeof(string)).ToList().ForEach(b => { ret.Add(b.GetValue(null).ToString()); });
+                return ret;
+            }
+        }
+    }
+```
