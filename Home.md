@@ -401,3 +401,9 @@ docker rmi -f {ImageTagName}
 95. Docker login, if encounter errors, remember to use docker id to login other than email
 96. Docker use national civil mirror, use **"cd ~/.docker   vi daemon.json , then in mirrors, fill https://registry.docker-cn.com in square bracket"**
 97. Mac check port holder **lsof -i:{portNo.}**
+98. Maven Idea 
+```
+src/main/resources: resource root
+src/main/Java:source root 
+src/test/java:test root
+```
