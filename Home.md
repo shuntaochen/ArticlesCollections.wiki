@@ -399,5 +399,5 @@ docker rmi -f {ImageTagName}
     }
 ```
 95. Docker login, if encounter errors, remember to use docker id to login other than email
-96. Docker use national mirror, use **"cd ~/.docker   vi daemon.json , then in mirrors, fill https://registry.docker-cn.com in square bracket"**
+96. Docker use civil mirror, use **"cd ~/.docker   vi daemon.json , then in mirrors, fill https://registry.docker-cn.com in square bracket"**
 97. Mac check port holder **lsof -i:{portNo.}**
