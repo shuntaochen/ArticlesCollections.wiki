@@ -407,3 +407,7 @@ src/main/resources: resource root
 src/main/Java:source root 
 src/test/java:test root
 ```
+99. Docker remove all images that have no repository and tag:
+```
+docker rmi `docker images | grep  "<none>" | awk '{print $3}'`
+```
