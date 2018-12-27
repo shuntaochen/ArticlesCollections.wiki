@@ -411,3 +411,8 @@ src/test/java:test root
 ```
 docker rmi `docker images | grep  "<none>" | awk '{print $3}'`
 ```
+100. Ef core scaffolding a dbcontext [Ref](https://codinginfinite.com/entity-framework-core-database-first-net-core-scaffold-mysql-db/)
+```
+mkdir Models
+dotnet ef dbcontext scaffold "Server=localhost;User Id=root;Password=abcd_1234;Database=ep-dynamicforms-db" "Pomelo.EntityFrameworkCore.MySql" -c DynamicForms DbContext -o Models
+```
