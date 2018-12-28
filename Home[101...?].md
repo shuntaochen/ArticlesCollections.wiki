@@ -1,4 +1,4 @@
-1. C# string utli, word plural and singular
+1. C# string util, word plural and singular
 ```
 public static class StringUtil
     {
