@@ -48,3 +48,4 @@
 49. [VS](http://visualstudioshortcuts.com/2017/)
 50. Docker network [Tencent cloud](https://cloud.tencent.com/developer/article/1083220)
 51. I have used the name, dotnet tricks.[DotNetTricks](https://www.dotnettricks.com/learn/designpatterns/mediator-design-pattern-c-sharp)
+52. Good VS2017 Document[Visual Studio](https://docs.microsoft.com/zh-cn/visualstudio/?view=vs-2017#pivot=get-started&panel=get-started1)
