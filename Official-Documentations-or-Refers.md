@@ -50,3 +50,4 @@
 51. I have used the name, dotnet tricks.[DotNetTricks](https://www.dotnettricks.com/learn/designpatterns/mediator-design-pattern-c-sharp)
 52. Good VS2017 Document[Visual Studio](https://docs.microsoft.com/zh-cn/visualstudio/?view=vs-2017#pivot=get-started&panel=get-started1)
 53. **Education** [How to install Tomcat Nanyang technological University](http://www.ntu.edu.sg/home/ehchua/programming/howto/tomcat_howto.html)
+54. Fish Shell [A cool shell](http://www.ruanyifeng.com/blog/2017/05/fish_shell.html)
