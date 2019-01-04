@@ -50,3 +50,7 @@ public static class StringUtil
         }
     }
 ```
+2. EF Core specify migration table name when more than one dbcontext is migrated in one database
+```
+return new DbContextOptionsBuilder<T>().UseMySql(connStr, x => x.MigrationsHistoryTable("__MigrationsHistoryForDynamicFormsDbContext")).Options;
+```
