@@ -54,3 +54,8 @@ public static class StringUtil
 ```
 return new DbContextOptionsBuilder<T>().UseMySql(connStr, x => x.MigrationsHistoryTable("__MigrationsHistoryForDynamicFormsDbContext")).Options;
 ```
+3. Git delete remote branch
+```
+git push --delete origin gitee
+#above line deletes remote remotes/origin/gitee
+```
