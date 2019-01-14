@@ -59,3 +59,9 @@ return new DbContextOptionsBuilder<T>().UseMySql(connStr, x => x.MigrationsHisto
 git push --delete origin gitee
 #above line deletes remote remotes/origin/gitee
 ```
+4. Abp default tenant and identity values
+```
+#for not logged in
+MultiTenancyEnabled=false; => AbpSession.UserId=null;&AbpSession.TenantId=1
+MultiTenancyEnabled=true; => AbpSession.UserId=null;&AbpSession.TenantId=null
+```
