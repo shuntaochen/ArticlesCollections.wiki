@@ -65,3 +65,8 @@ git push --delete origin gitee
 MultiTenancyEnabled=false; => AbpSession.UserId=null;&AbpSession.TenantId=1
 MultiTenancyEnabled=true; => AbpSession.UserId=null;&AbpSession.TenantId=null
 ```
+5. Windows bash run notepad in background
+```
+#remember to add **&** to the end
+nohup notepad demo.sh &
+```
