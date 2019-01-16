@@ -70,3 +70,9 @@ MultiTenancyEnabled=true; => AbpSession.UserId=null;&AbpSession.TenantId=null
 #remember to add **&** to the end
 nohup notepad demo.sh &
 ```
+6. CentOS inspect memory
+```
+free -m
+# below command is more detailed
+top
+```
