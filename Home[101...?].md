@@ -76,3 +76,4 @@ free -m
 # below command is more detailed
 top
 ```
+7. Set up VPN using PPTPD on centos [Manual](https://yq.aliyun.com/articles/427931)
