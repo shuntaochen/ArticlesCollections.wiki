@@ -77,3 +77,4 @@ free -m
 top
 ```
 7. Set up VPN using PPTPD on centos [Manual](https://yq.aliyun.com/articles/427931)
+8. The reason why I am not having my gitlab on my cloud machine so stable is that ***my server is not having enough memory*** to run docker gitlab, gitlab requires at least 2 gigabytes at least to serve as code version server
