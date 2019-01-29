@@ -79,3 +79,10 @@ top
 7. Set up VPN using PPTPD on centos [Manual](https://yq.aliyun.com/articles/427931)
 8. The reason why I am not having my gitlab on my cloud machine so stable is that ***my server is not having enough memory*** to run docker gitlab, gitlab requires at least 2 gigabytes at least to serve as code version server
 9. If you are going to set up a series of services, and you can specify the ports, for instance, you are using docker, I feel mapping the ports in a range is much easier to remember, eg. 18029,18030,18031
+10. Mysql check and set connection count:
+```
+mysql -u root -p
+show processlist;
+#Or
+mysqladmin -uroot -p*** status
+```
