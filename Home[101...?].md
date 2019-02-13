@@ -116,3 +116,4 @@ sed -i.bak s/0.0.0.0/192.168.1.7/g application.yml
 alias
 ```
 16. **WGET to download file, curl -X get url to issue request**
+17. View java processes on CentOS, use **jps**
