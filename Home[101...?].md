@@ -145,4 +145,6 @@ tar -cvjpf etc.tar.bz2 /etc
 tar -tvjf　etc.tar.bz2
 #unpack
 tar -xvjf　etc.tar.bz2　
+#network
+netstat -anp|grep someport
 ```
