@@ -117,3 +117,18 @@ alias
 ```
 16. **WGET to download file, curl -X get url to issue request**
 17. View java processes on CentOS, use **jps**
+18. User and group management in CentOS
+```
+#add group es
+groupadd es
+#add user to group
+useradd es -g es
+#show groups
+cat /etc/group
+#show user infos
+cat /etc/passwd
+#show user group
+groups es
+#modify user es password
+passwd es
+```
