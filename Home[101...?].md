@@ -88,8 +88,12 @@ mysqladmin -uroot -p*** status
 ```
 11. Show logs from log file end on CentOs:
 ```
-#equal to -n 100, -f means follow
+#equal to -n 100, -f means follow, show last 100 lines
 tail -100 webapp.log
+#show first 100 lines
+head 100 webapp.log
+# using sed to specify range of lines
+sed -n '5,10p' webapp.log
 ```
 12. Show a certain field in every line:
 ```
