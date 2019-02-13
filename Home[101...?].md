@@ -86,7 +86,7 @@ show processlist;
 #Or
 mysqladmin -uroot -p*** status
 ```
-11. Show logs from log file end:
+11. Show logs from log file end on CentOs:
 ```
 #equal to -n 100, -f means follow
 tail -100 webapp.log
