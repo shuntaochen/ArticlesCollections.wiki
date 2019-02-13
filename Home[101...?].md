@@ -110,7 +110,7 @@ wc -l webapp.log
 #-i.bak backs up the file to .bak file and saves the changes, like below application.yml.bak
 sed -i.bak s/0.0.0.0/192.168.1.7/g application.yml
 ```
-15. Linux command alias
+15. Linux command **alias**
 ```
 #uncomment alias in .bashrc or use \command, eg. \cp src dest
 alias
