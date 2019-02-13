@@ -115,3 +115,4 @@ sed -i.bak s/0.0.0.0/192.168.1.7/g application.yml
 #uncomment alias in .bashrc or use \command, eg. \cp src dest
 alias
 ```
+16. WGET to download file, curl -X get url to issue request
