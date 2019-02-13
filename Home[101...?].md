@@ -91,3 +91,8 @@ mysqladmin -uroot -p*** status
 #equal to -n 100, -f means follow
 tail -100 webapp.log
 ```
+12. Show a certain field in every line:
+```
+#-F specifies the splitter is white space, awk is a pattern scan and processing language 
+docker ps| awk -F ' ' '{print $2}'
+```
