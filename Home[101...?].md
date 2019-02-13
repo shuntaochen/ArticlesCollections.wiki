@@ -100,3 +100,8 @@ sed -n '5,10p' webapp.log
 #-F specifies the splitter is white space, awk is a pattern scan and processing language 
 docker ps| awk -F ' ' '{print $2}'
 ```
+13. Statistic lines in a file in Linux
+```
+#-w for words -c for bytes
+wc -l webapp.log
+```
