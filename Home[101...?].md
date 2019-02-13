@@ -137,7 +137,7 @@ passwd es
 ln -s /srcdir/ linkname
 rm -rf linkname
 ```
-20. **zip** to pack folder, and **unzip** to unpack, **tar -axvf filename.tar.gz** to unpack package
+20. **zip** to pack folder, and **unzip** to unpack, **tar -zxvf filename.tar.gz** to unpack package
 ```
 #pack
 tar -cvjpf etc.tar.bz2 /etc
