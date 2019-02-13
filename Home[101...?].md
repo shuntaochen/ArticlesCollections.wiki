@@ -132,3 +132,8 @@ groups es
 #modify user es password
 passwd es
 ```
+19. Linux create soft link shortcut
+```
+ln -s /srcdir/ linkname
+rm -rf linkname
+```
