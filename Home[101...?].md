@@ -86,7 +86,7 @@ show processlist;
 #Or
 mysqladmin -uroot -p*** status
 ```
-11. Show logs from log file end on CentOs:
+11. Show logs **from file end using tail** on CentOs:
 ```
 #equal to -n 100, -f means follow, show last 100 lines
 tail -100 webapp.log
@@ -97,15 +97,15 @@ sed -n '5,10p' webapp.log
 ```
 12. Show a certain field in every line:
 ```
-#-F specifies the splitter is white space, awk is a pattern scan and processing language 
+#-F specifies the splitter is white space, **awk** is a pattern scan and processing language 
 docker ps| awk -F ' ' '{print $2}'
 ```
-13. Statistic lines in a file in Linux
+13. **Statistic** lines in a file in Linux
 ```
 #-w for words -c for bytes
 wc -l webapp.log
 ```
-14. Sed search and replace content in file
+14. **Sed** search and replace content in file
 ```
 #-i.bak backs up the file to .bak file and saves the changes, like below application.yml.bak
 sed -i.bak s/0.0.0.0/192.168.1.7/g application.yml
@@ -115,4 +115,4 @@ sed -i.bak s/0.0.0.0/192.168.1.7/g application.yml
 #uncomment alias in .bashrc or use \command, eg. \cp src dest
 alias
 ```
-16. WGET to download file, curl -X get url to issue request
+16. **WGET to download file, curl -X get url to issue request**
