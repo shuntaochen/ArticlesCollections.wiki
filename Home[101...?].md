@@ -148,3 +148,10 @@ tar -xvjf　etc.tar.bz2　
 #network
 netstat -anp|grep someport
 ```
+21. iptables firewall usage:
+```
+iptables -A INPUT -p tcp --dport 9001 -j ACCEPT
+iptables -A OUTPUT -p tcp --sport 9001 -j ACCEPT
+iptables -L -n
+service iptables save
+```
