@@ -105,3 +105,8 @@ docker ps| awk -F ' ' '{print $2}'
 #-w for words -c for bytes
 wc -l webapp.log
 ```
+14. Sed search and replace content in file
+```
+#-i.bak backs up the file to .bak file and saves the changes, like below application.yml.bak
+sed -i.bak s/0.0.0.0/192.168.1.7/g application.yml
+```
