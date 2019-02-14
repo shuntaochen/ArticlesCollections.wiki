@@ -155,3 +155,8 @@ iptables -A OUTPUT -p tcp --sport 9001 -j ACCEPT
 iptables -L -n
 service iptables save
 ```
+22. Docker remove stopped containers
+```
+#-f option removes all containers
+docker rm $(sudo docker ps -a -q)
+```
