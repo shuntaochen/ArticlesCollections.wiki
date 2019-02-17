@@ -164,3 +164,8 @@ docker rm $(sudo docker ps -a -q)
 ```
 pip install --target=/Volumes/o/pipsource tensorflow
 ```
+24. Mac and linux, rename files or folders
+```
+#rename is also effective for folders
+rename s/oldpart/newpart/ `ls`
+```
