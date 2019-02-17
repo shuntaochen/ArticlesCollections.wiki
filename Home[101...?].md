@@ -160,3 +160,7 @@ service iptables save
 #-f option removes all containers
 docker rm $(sudo docker ps -a -q)
 ```
+23. Pip install specify target folder
+```
+pip install --target=/Volumes/o/pipsource tensorflow
+```
