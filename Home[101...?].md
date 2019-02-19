@@ -178,7 +178,7 @@ systemctl enable sendmail
 ```
 26. Configure mail server using sendmail [Setup](https://tecadmin.net/install-sendmail-server-on-centos-rhel-server/)
 ```
-#View mailq
+#View mail queue
 mailq
 #Send mail
 echo "test content"|mail -s "TestSubject" mail@caloch.cn
