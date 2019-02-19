@@ -169,3 +169,10 @@ pip install --target=/Volumes/o/pipsource tensorflow
 #rename is also effective for folders
 rename s/oldpart/newpart/ `ls`
 ```
+25. Centos a program start with system
+```
+#Meaning same to below commond, like alias, will redirect
+chkconfig sendmail on
+#This service starts at system startup
+systemctl enable sendmail
+```
