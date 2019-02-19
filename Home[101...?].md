@@ -182,4 +182,6 @@ systemctl enable sendmail
 mailq
 #Send mail
 echo "test content"|mail -s "TestSubject" mail@caloch.cn
+#See logs
+cat /var/log/maillog
 ```
