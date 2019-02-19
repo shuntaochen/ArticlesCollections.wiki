@@ -50,6 +50,9 @@ Welcome to the ArticlesCollections wiki!
 firewall-cmd --zone=public --add-port=10000-20000/udp --permanent
 firewall-cmd --zone=public --add-port=80/tcp --permanent    
 firewall-cmd --reload
+#remove port
+firewall-cmd --zone=public --remove-port=25/tcp --permanent
+firewall-cmd --reload
 ```
 32. Docker enter bash of certain container: 
 ```
