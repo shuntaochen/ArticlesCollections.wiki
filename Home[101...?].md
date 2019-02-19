@@ -185,3 +185,8 @@ echo "test content"|mail -s "TestSubject" mail@caloch.cn
 #See logs
 cat /var/log/maillog
 ```
+27. Remember to use telnet tool to check destination server and port is accessible
+```
+yum install -y telnet
+telnet caloch.cn 25
+```
