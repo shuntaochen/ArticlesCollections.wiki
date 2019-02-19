@@ -190,3 +190,8 @@ cat /var/log/maillog
 yum install -y telnet
 telnet caloch.cn 25
 ```
+28. Docker change and migrate default data repository
+```
+# For current version I am using
+dockerd --data-root /home/docker
+```
