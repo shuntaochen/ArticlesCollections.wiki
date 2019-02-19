@@ -176,3 +176,10 @@ chkconfig sendmail on
 #This service starts at system startup
 systemctl enable sendmail
 ```
+26. Configure mail server using sendmail [Setup](https://tecadmin.net/install-sendmail-server-on-centos-rhel-server/)
+```
+#View mailq
+mailq
+#Send mail
+echo "test content"|mail -s "TestSubject" mail@caloch.cn
+```
