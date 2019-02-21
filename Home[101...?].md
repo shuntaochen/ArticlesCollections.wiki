@@ -195,3 +195,6 @@ telnet caloch.cn 25
 # For current version I am using
 dockerd --data-root /home/docker
 ```
+29. Configuration management in .net core[Explanation and Comparison Mainly on Consul](https://www.cnblogs.com/chenug/p/9610172.html)
+```
+```
