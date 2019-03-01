@@ -198,3 +198,8 @@ dockerd --data-root /home/docker
 29. Configuration management in .net core[Explanation and Comparison Mainly on Consul](https://www.cnblogs.com/chenug/p/9610172.html)
 ```
 ```
+30. How to call XiaoAi classmate with XiaoMi blue tooth ear phone youth version:
+```
+1. Short press call button
+2. Hold and press call button a second time for 2 seconds
+```
