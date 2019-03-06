@@ -204,3 +204,10 @@ dockerd --data-root /home/docker
 2. Hold and press call button a second time for 2 seconds
 ```
 31. Linux **"cd"** change to previous directory, **cd -**
+32. Elasticsearch everything right, but meet with error complaining Java version too low, but java_home is java8
+```
+Hints:
+1. Make sure you are trying to start elasticsearch under anti-root account
+2. When you have switched to ie. user "es", switch to elasticsearch bin folder from root dir again, ie. cd /home/elasticsearch/es6.*/bin
+3. Run "sh elasticsearch -d"
+```
