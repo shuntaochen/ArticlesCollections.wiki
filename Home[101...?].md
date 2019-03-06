@@ -203,3 +203,4 @@ dockerd --data-root /home/docker
 1. Short press call button
 2. Hold and press call button a second time for 2 seconds
 ```
+31. Linux **cd** change to previous directory, **cd -**
