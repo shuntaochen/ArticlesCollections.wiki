@@ -211,3 +211,8 @@ Hints:
 2. When you have switched to ie. user "es", switch to elasticsearch bin folder from root dir again, ie. cd /home/elasticsearch/es6.*/bin
 3. Run "sh elasticsearch -d"
 ```
+33. Sending List<string> in c# webapi on URL
+```
+#It should be able to receive List<string> with multi-values for the parameter
+http://192.168.31.81:18040/api/services/app/ConfigCenter/GetServiceConfigAsync?serviceDir=ConfigCenter&settings=appsettings.json&settings=appsettings.Development.json
+```
