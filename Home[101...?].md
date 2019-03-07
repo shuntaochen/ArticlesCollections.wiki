@@ -216,3 +216,29 @@ Hints:
 #It should be able to receive List<string> with multi-values for the parameter
 http://192.168.31.81:18040/api/services/app/ConfigCenter/GetServiceConfigAsync?serviceDir=ConfigCenter&settings=appsettings.json&settings=appsettings.Development.json
 ```
+34. A Loop to handle C# Json data tree, flatten to tree
+```
+           //start loop of content of new setting file
+                    foreach (var newItem in newSettings)
+                    {
+                        var newSettingVal = newItem.Value;
+
+                        JToken originalVal = originalContent;
+
+                        var keyIndexerArray = newItem.Key.Split(':');
+
+                        var newVal = new JObject();
+                        var newValObj = new JObject();
+                        for (int i = 0; i < keyIndexerArray.Length; i++)
+                        {
+                            var key = keyIndexerArray[i];
+                            newVal[key] = new JObject();
+                            if (0 == i) newValObj = newVal as JObject;
+                            if (i == keyIndexerArray.Length - 1) newVal[key] = newSettingVal;
+                            newVal = newVal[key] as JObject;
+                        }
+
+                        originalContent.Merge(newValObj);
+
+                    }
+```
