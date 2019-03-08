@@ -249,7 +249,13 @@ http://192.168.31.81:18040/api/services/app/ConfigCenter/GetServiceConfigAsync?s
             //var obja = jobj["a"];
             //var objb = obja["b"];
             //var objc = objb["c"];
-            JToken dest = jobj.SelectToken("a.b");
-            dest["c"] = 5;
-//Result is {a:{b:{c:5}}}
+            var expression = "a:b:c";
+            var expList = expression.Split(':').ToList();
+            var lastEl = expList.Last();
+            expList.RemoveAt(expList.Count - 1);
+            var jPath = string.Join('.', expList.ToArray());
+            bool assert = jPath == "a.b";
+            JToken dest = jobj.SelectToken(jPath);
+            dest[lastEl] = 5;
+//Result is {a:{b:{c:5}}}, variable jobj is modified
 ```
