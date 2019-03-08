@@ -242,3 +242,14 @@ http://192.168.31.81:18040/api/services/app/ConfigCenter/GetServiceConfigAsync?s
 
                     }
 ```
+35. Use of NewtonSoft JToken select
+```
+            var a = @"{a:{b:{c:1}}}";
+            JObject jobj = JObject.Parse(a);
+            //var obja = jobj["a"];
+            //var objb = obja["b"];
+            //var objc = objb["c"];
+            JToken dest = jobj.SelectToken("a.b");
+            dest["c"] = 5;
+//Result is {a:{b:{c:5}}}
+```
