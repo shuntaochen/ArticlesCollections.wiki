@@ -269,3 +269,9 @@ sed -i "s/old/new/g" {fileName}
 sed -I "s/^/newstart&/g; s/$/&{tail}/g"
 
 ```
+37. The **read** command in shell
+```
+avariable=54
+#should not include $ to apply new value from input read, below line changes the value of variable to new read from shell
+read avariable
+```
