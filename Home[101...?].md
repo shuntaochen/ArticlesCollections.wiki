@@ -262,7 +262,7 @@ http://192.168.31.81:18040/api/services/app/ConfigCenter/GetServiceConfigAsync?s
 36. The use of **sed** command explanation in details [Sed](https://m.pythontab.com/article/1324)
 ```
 sed -i "s/old/new/g" {fileName}
-#"s/" stands for to replace
+#"s/" stands for to replace, **substitute for**, substitution,"stitute" is word root for "stand"
 #g stands for the whole line globally
 # execute multi replace, ^ for start of whole text, $ for end of whole text, /& to append
 #below line to replace and append to tail the tail message
