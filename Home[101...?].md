@@ -259,3 +259,13 @@ http://192.168.31.81:18040/api/services/app/ConfigCenter/GetServiceConfigAsync?s
             dest[lastEl] = 5;
 //Result is {a:{b:{c:5}}}, variable jobj is modified
 ```
+36. The use of **sed** command explanation in details [Sed](https://m.pythontab.com/article/1324)
+```
+sed -i "s/old/new/g" {fileName}
+#"s/" stands for to replace
+#g stands for the whole line globally
+# execute multi replace, ^ for start of whole text, $ for end of whole text, /& to append
+#below line to replace and append to tail the tail message
+sed -I "s/old/new/g; s/$/&{tail}/g"
+
+```
