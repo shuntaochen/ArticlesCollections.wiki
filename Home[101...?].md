@@ -265,7 +265,7 @@ sed -i "s/old/new/g" {fileName}
 #"s/" stands for to replace, **substitute for**, substitution,"stitute" is word root for "stand"
 #g stands for the whole line globally
 # execute multi replace, ^ for start of whole text, $ for end of whole text, /& to append
-#below line to replace and append to tail the tail message
-sed -I "s/old/new/g; s/$/&{tail}/g"
+#below line to append newstart to text and replace and append to tail the tail message
+sed -I "s/^/newstart&/g; s/$/&{tail}/g"
 
 ```
