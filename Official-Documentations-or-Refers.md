@@ -55,3 +55,4 @@
 56. VPN set up on CENTOS [This website seems not bad,mark](https://blog.linuxeye.cn/412.html)
 57. <font color=#ff0000 size=72>TLDP</font> [TheLinuxDocumentProject](https://www.tldp.org/)
 58. Ocelot [Api Gateway Ocelot](https://ocelot.readthedocs.io/en/latest/features/servicediscovery.html)
+59. Bit operation explained  [BitOperation](http://www.w3school.com.cn/js/pro_js_operators_bitwise.asp)
