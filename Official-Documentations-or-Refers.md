@@ -57,3 +57,4 @@
 58. Ocelot [Api Gateway Ocelot](https://ocelot.readthedocs.io/en/latest/features/servicediscovery.html)
 59. Bit operation explained  [BitOperation](http://www.w3school.com.cn/js/pro_js_operators_bitwise.asp)
 60. ***!Important and root cause* [Create Class with Roslyn](https://carlos.mendible.com/2017/03/02/create-a-class-with-net-core-and-roslyn/)
+61. [ILGenerator in C#](http://etutorials.org/Programming/C+in+a+nutshell+tutorial/Part+IV+API+Quick+Reference/Chapter+36.+System.Reflection.Emit/OpCode/)
