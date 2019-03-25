@@ -286,3 +286,71 @@ RelationalDatabaseCreator databaseCreator =
     (RelationalDatabaseCreator) context.Database.GetService<IDatabaseCreator>();
 databaseCreator.CreateTables();
 ```
+40. EFCore dynamically add entity set into DbContext. [EF build a model on runtime](https://romiller.com/2012/03/26/dynamically-building-a-model-with-code-first/)
+```
+//way1:
+[AttributeUsage(AttributeTargets.Class)]
+public class PersistentAttribute : Attribute
+{
+}
+//Scan all assemblies and types and add to dbcontext dynamically
+public class MyContext : DbContext
+{
+  protected override void OnModelCreating(DbModelBuilder modelBuilder)
+  {
+    var entityMethod = typeof(DbModelBuilder).GetMethod("Entity");
+
+    foreach (var assembly in AppDomain.CurrentDomain.GetAssemblies())
+    {
+      var entityTypes = assembly
+        .GetTypes()
+        .Where(t =>
+          t.GetCustomAttributes(typeof(PersistentAttribute), inherit: true)
+          .Any());
+
+      foreach (var type in entityTypes)
+      {
+        entityMethod.MakeGenericMethod(type)
+          .Invoke(modelBuilder, new object[] { });
+      }
+    }
+  }
+}
+//------
+//way2: An Alternative Using EntityConfiguration<TEntity>
+public class MyContext : DbContext
+{
+  protected override void OnModelCreating(DbModelBuilder modelBuilder)
+  {
+    var addMethod = typeof(ConfigurationRegistrar)
+      .GetMethods()
+      .Single(m => 
+        m.Name == "Add" 
+        && m.GetGenericArguments().Any(a => a.Name == "TEntityType"));
+
+    foreach (var assembly in AppDomain.CurrentDomain
+      .GetAssemblies()
+      .Where(a => a.GetName().Name != "EntityFramework"))
+    {
+      var configTypes = assembly
+        .GetTypes()
+        .Where(t => t.BaseType != null
+          && t.BaseType.IsGenericType
+          && t.BaseType.GetGenericTypeDefinition() == typeof(EntityTypeConfiguration<>));
+
+      foreach (var type in configTypes)
+      {
+        var entityType = type.BaseType.GetGenericArguments().Single();
+
+        var entityConfig = assembly.CreateInstance(type.FullName);
+        addMethod.MakeGenericMethod(entityType)
+          .Invoke(modelBuilder.Configurations, new object[] { entityConfig });
+      }
+    }
+  }
+}
+//To handle model changes
+var config = new DbMigrationsConfiguration<MyContext> { AutomaticMigrationsEnabled = true };
+var migrator = new DbMigrator(config);
+migrator.Update();
+```
