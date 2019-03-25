@@ -360,6 +360,7 @@ var migrator = new DbMigrator(config);
 migrator.Update();
 ```
 <details>
+
 41. C# IL Programming to create methods dynamically, the things important to know are opcodes!
 ```
 public delegate void VoidNoParamsMethod();
