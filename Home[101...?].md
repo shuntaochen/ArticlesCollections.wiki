@@ -280,3 +280,9 @@ read avariable
 dotnet ef migrations add {MigrationName} -c {DbContextName}
 dotnet ef database update -c {DbContextName}
 ```
+39. EFCore create database at on runtime
+```
+RelationalDatabaseCreator databaseCreator = 
+    (RelationalDatabaseCreator) context.Database.GetService<IDatabaseCreator>();
+databaseCreator.CreateTables();
+```
