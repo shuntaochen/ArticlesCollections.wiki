@@ -360,3 +360,21 @@ var migrator = new DbMigrator(config);
 migrator.Update();
 ```
 <details>
+41. C# IL Programming to create methods dynamically, the things important to know are opcodes!
+```
+public delegate void VoidNoParamsMethod();
+DynamicMethod dm = new DynamicMethod("SetValueMethod", null, new Type[] { /*typeof(object), typeof(object)*/ }, true);
+            ILGenerator generator = dm.GetILGenerator();
+            generator.DeclareLocal(typeof(int));    //声明变量
+            generator.Emit(OpCodes.Ldc_I4, 123);
+            generator.Emit(OpCodes.Stloc_0)
+ MethodInfo toStringMethodInfo = typeof(Int32).GetMethod("ToString", new Type[] { });
+            generator.Emit(OpCodes.Call, toStringMethodInfo);
+
+//将函数作为 委托
+VoidNoParamsMethod delegateMethod = (VoidNoParamsMethod)dm.CreateDelegate(typeof(VoidNoParamsMethod));
+delegateMethod.Invoke();
+
+
+
+```
