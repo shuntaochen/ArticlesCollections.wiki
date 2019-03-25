@@ -275,3 +275,8 @@ avariable=54
 #should not include $ to apply new value from input read, below line changes the value of variable to new read from shell
 read avariable
 ```
+38. EFCore create migration and update database
+```
+dotnet ef migrations add {MigrationName} -c {DbContextName}
+dotnet ef database update -c {DbContextName}
+```
