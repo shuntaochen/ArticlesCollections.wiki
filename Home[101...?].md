@@ -302,7 +302,8 @@ public class MyContext : DbContext
 {
   protected override void OnModelCreating(DbModelBuilder modelBuilder)
   {
-    var entityMethod = typeof(DbModelBuilder).GetMethod("Entity");
+//Generates entity dbsets for Persistent annotated entity types from all assemblies
+    var entityMethod = typeof(ModelBuilder).GetMethods().FirstOrDefault(m => m.Name == "Entity");
 
     foreach (var assembly in AppDomain.CurrentDomain.GetAssemblies())
     {
