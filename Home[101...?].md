@@ -286,7 +286,10 @@ RelationalDatabaseCreator databaseCreator =
     (RelationalDatabaseCreator) context.Database.GetService<IDatabaseCreator>();
 databaseCreator.CreateTables();
 ```
-40. EFCore dynamically add entity set into DbContext. [EF build a model on runtime](https://romiller.com/2012/03/26/dynamically-building-a-model-with-code-first/)
+40. [EF build a model on runtime](https://romiller.com/2012/03/26/dynamically-building-a-model-with-code-first/)
+<details>
+
+<summary>EFCore dynamically add entity set into DbContext. </summary>
 ```
 //way1:
 [AttributeUsage(AttributeTargets.Class)]
@@ -354,10 +357,4 @@ var config = new DbMigrationsConfiguration<MyContext> { AutomaticMigrationsEnabl
 var migrator = new DbMigrator(config);
 migrator.Update();
 ```
-## collapsible markdown?
-
 <details>
-<summary>CLICK ME</summary>
-
-**<summary>标签与正文间一定要空一行！！！**
-</details>
