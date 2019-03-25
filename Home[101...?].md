@@ -290,6 +290,7 @@ databaseCreator.CreateTables();
 <details>
 
 <summary>EFCore dynamically add entity set into DbContext. </summary>
+
 ```
 //way1:
 [AttributeUsage(AttributeTargets.Class)]
