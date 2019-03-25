@@ -354,3 +354,10 @@ var config = new DbMigrationsConfiguration<MyContext> { AutomaticMigrationsEnabl
 var migrator = new DbMigrator(config);
 migrator.Update();
 ```
+## collapsible markdown?
+
+<details>
+<summary>CLICK ME</summary>
+
+**<summary>标签与正文间一定要空一行！！！**
+</details>
