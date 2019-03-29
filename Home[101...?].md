@@ -379,3 +379,18 @@ delegateMethod.Invoke();
 
 
 ```
+42. On Distinct in C#, when comparing, equality comparer gethashcode method using obj.tostring.gethashcode() works fine, how to calculate this hashcode?
+```
+    public class SameLangTextEqualityComparer : IEqualityComparer<LanguageTextListDto>
+    {
+        public bool Equals(LanguageTextListDto x, LanguageTextListDto y)
+        {
+            return x.Key == y.Key && x.BaseValue == y.BaseValue && x.TargetValue == y.TargetValue;
+        }
+
+        public int GetHashCode(LanguageTextListDto obj)
+        {//must be overall unique, obj.targetvalue.gethashcode throws exception, but below works.
+            return obj.ToString().GetHashCode();
+        }
+    }
+```
