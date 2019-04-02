@@ -394,3 +394,8 @@ delegateMethod.Invoke();
         }
     }
 ```
+43. How to query MongoDb on nested objects:
+```
+//condition can be $eq, $lt, $ht, etc. Refer to the official documents for more information on my Wiki page of official documents page.
+db.MongoEditorTree.find({"formConfigData.formInfo.version":{ $eq: 48}})
+```
