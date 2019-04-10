@@ -400,3 +400,52 @@ delegateMethod.Invoke();
 db.MongoEditorTree.find({"formConfigData.formInfo.version":{ $eq: 48}})
 db.MongoEditorTree.find({"formConfigData.formInfo.version":48})
 ```
+44. Ways to record http request time using httpclient
+```
+.Change Log Level to Information or Trace
+
+{
+  "Logging": {
+    "LogLevel": {
+      "Default": "Information",
+      //"System.Net.Http.HttpClient": "Information"
+    }
+  }
+}
+Sample output
+
+info: System.Net.Http.HttpClient.MyClient.LogicalHandler[100]
+  Start processing HTTP request GET https://api.github.com/repos/aspnet/docs/branches
+
+info: System.Net.Http.HttpClient.MyClient.ClientHandler[100]
+  Sending HTTP request GET https://api.github.com/repos/aspnet/docs/branches
+
+info: System.Net.Http.HttpClient.MyClient.ClientHandler[101]
+  Received HTTP response after 682.9818ms - OK
+
+info: System.Net.Http.HttpClient.MyClient.LogicalHandler[101]
+  End processing HTTP request after 693.1094ms - OK
+2.public class TimingHandler : DelegatingHandler
+{
+    private readonly ILogger<TimingHandler> _logger;
+
+    public TimingHandler(ILogger<TimingHandler> logger)
+    {
+        _logger = logger;
+    }
+
+    protected override async Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, 
+        CancellationToken cancellationToken)
+    {
+        var sw = Stopwatch.StartNew();
+
+        _logger.LogInformation("Starting request");
+
+        var response = await base.SendAsync(request, cancellationToken);
+
+        _logger.LogInformation($"Finished request in {sw.ElapsedMilliseconds}ms");
+
+        return response;
+    }
+}
+```
