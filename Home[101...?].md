@@ -449,3 +449,14 @@ info: System.Net.Http.HttpClient.MyClient.LogicalHandler[101]
     }
 }
 ```
+45. Execute async method in console main method
+```
+ // 声明一个委托实例
+            Action act = async () =>
+             {
+                 await RunAsync();
+             };
+
+            // 执行委托
+            act();
+```
