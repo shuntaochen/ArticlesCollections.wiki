@@ -460,3 +460,7 @@ info: System.Net.Http.HttpClient.MyClient.LogicalHandler[101]
             // 执行委托
             act();
 ```
+46. Use of ThreadLocal<T> or AsyncLocal<T> in C#
+```
+//This keeps the value the same in threads
+```
