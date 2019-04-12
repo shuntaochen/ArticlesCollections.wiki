@@ -60,4 +60,3 @@
 61. [ILGenerator in C#](http://etutorials.org/Programming/C+in+a+nutshell+tutorial/Part+IV+API+Quick+Reference/Chapter+36.+System.Reflection.Emit/OpCode/)
 62. Windows API tutorial [WindowsAPI](http://zetcode.com/gui/winapi/)
 63. MongoDb Official Document [MongoDb](https://docs.mongodb.com/manual/tutorial/query-embedded-documents/)
-64. Cool C# [C# Explained](https://docs.microsoft.com/zh-cn/dotnet/csharp/index)
