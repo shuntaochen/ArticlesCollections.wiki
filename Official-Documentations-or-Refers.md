@@ -61,3 +61,4 @@
 62. Windows API tutorial [WindowsAPI](http://zetcode.com/gui/winapi/)
 63. MongoDb Official Document [MongoDb](https://docs.mongodb.com/manual/tutorial/query-embedded-documents/)
 64. .Net [DotNet](https://docs.microsoft.com/zh-cn/dotnet/index)
+65. CLR And GC explained [Garbage Collection](https://docs.microsoft.com/en-us/dotnet/standard/garbage-collection/index)
