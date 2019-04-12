@@ -464,3 +464,4 @@ info: System.Net.Http.HttpClient.MyClient.LogicalHandler[101]
 ```
 //This keeps the value the same in threads
 ```
+47. Computers use byte as address accumulation unit. Eg. int type each time adds 4, ie. 4bytes, but it counts in bytes.
