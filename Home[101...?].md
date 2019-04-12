@@ -465,3 +465,7 @@ info: System.Net.Http.HttpClient.MyClient.LogicalHandler[101]
 //This keeps the value the same in threads
 ```
 47. Computers use byte as address accumulation unit. Eg. int type each time adds 4, ie. 4bytes, but it counts in bytes.
+48. When to use C# unsafe code [Doc](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/unsafe-code-pointers/)
+```
+//Unsafe can increase software performance in some cases, and interaction with native code requires unsafe code blocks and pointers. 
+```
