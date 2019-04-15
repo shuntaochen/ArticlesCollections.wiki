@@ -469,3 +469,9 @@ info: System.Net.Http.HttpClient.MyClient.LogicalHandler[101]
 ```
 //Unsafe can increase software performance in some cases, and interaction with native code requires unsafe code blocks and pointers. 
 ```
+49. How to see windows expiration time:
+```
+1. Windows+R
+2. lmgr.vbs -xpr
+3. See it.
+```
