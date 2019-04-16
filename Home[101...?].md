@@ -475,3 +475,4 @@ info: System.Net.Http.HttpClient.MyClient.LogicalHandler[101]
 2. lmgr.vbs -xpr
 3. See it.
 ```
+50. Ip address and the categories [IP Explained](https://baike.baidu.com/item/IP%E5%9C%B0%E5%9D%80/150859?fr=aladdin)
