@@ -477,3 +477,4 @@ info: System.Net.Http.HttpClient.MyClient.LogicalHandler[101]
 ```
 50. Ip address and the categories [IP Explained](https://baike.baidu.com/item/IP%E5%9C%B0%E5%9D%80/150859?fr=aladdin)
 51. **"yum install -y java-1.8.0-openjdk*"**, dir: /usr/lib/jvm, vi /etc/profile, **yum install gcc-c++.x86_64**
+52. Subnet mask,hosts count, subnets, ip substitution, broadcast and multicast [Ip Addr](https://jingyan.baidu.com/article/ae97a646d936ddbbfd461d02.html)
