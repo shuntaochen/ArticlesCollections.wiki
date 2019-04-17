@@ -476,4 +476,4 @@ info: System.Net.Http.HttpClient.MyClient.LogicalHandler[101]
 3. See it.
 ```
 50. Ip address and the categories [IP Explained](https://baike.baidu.com/item/IP%E5%9C%B0%E5%9D%80/150859?fr=aladdin)
-51. **"yum install -y java-1.8.0-openjdk*"**, dir: /usr/lib/jvm, vi /etc/profile
+51. **"yum install -y java-1.8.0-openjdk*"**, dir: /usr/lib/jvm, vi /etc/profile, **yum install gcc-c++.x86_64**
