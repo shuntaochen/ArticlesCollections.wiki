@@ -489,7 +489,7 @@ info: System.Net.Http.HttpClient.MyClient.LogicalHandler[101]
 55. Linux remote execute command: **"ssh 192.168.1.7 "cd /home ; ls""** or **"ssh admin@192.168.1.7 'cd /home ; ls'"**, below to execute script
 ```
 #!/bin/bash 
-#上面行指定解释器,下面行重定向标准错误到标准输出，输出重定向到空设备表示不输出, redirect standard output to null device, and error to standard output
+#上面行指定解释器,下面行重定向标准错误到标准输出，输出重定向到空设备表示不输出, redirect standard output to null device, and error to standard output,<<eeooff 和eeooff,
 ssh 192.168.1.7 > /dev/null 2>&1 <<eeooff  
 cd ~
 touch test.txt
