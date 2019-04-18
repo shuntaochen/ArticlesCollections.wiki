@@ -486,3 +486,4 @@ info: System.Net.Http.HttpClient.MyClient.LogicalHandler[101]
 3. ssh-copy-id {destMachineIp}: eg "ssh-copy-id 192.168.1.7", and input password to ensure copy success
 4. login without password is available now: **"ssh 192.168.1.7"**, this logs in with user admin
 ```
+55. Linux remote execute command: **"ssh 192.168.1.7 "cd /home ; ls""** or **"ssh admin@192.168.1.7 'cd /home ; ls'"**
