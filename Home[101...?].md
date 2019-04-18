@@ -487,4 +487,4 @@ info: System.Net.Http.HttpClient.MyClient.LogicalHandler[101]
 4. login without password is available now: **"ssh 192.168.1.7"**, this logs in with user admin
 ```
 55. Linux remote execute command: **"ssh 192.168.1.7 "cd /home ; ls""** or **"ssh admin@192.168.1.7 'cd /home ; ls'"**
-56. Flexibly use alias command as command shortcuts, eg "alias srv=ssh 192.168.1.7"
+56. **Flexibly use alias command as command shortcuts, eg "alias srv=ssh 192.168.1.7"**
