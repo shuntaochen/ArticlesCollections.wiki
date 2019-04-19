@@ -499,3 +499,8 @@ echo done
 
 ```
 56. **Flexibly use alias command as command shortcuts, eg "alias srv=ssh 192.168.1.7"**
+57. Curl to issue http post request or download files
+```
+curl -X POST {url} -H "{header1}" -H "{header1}" -d ""
+curl -o a.html www.baidu.com
+```
