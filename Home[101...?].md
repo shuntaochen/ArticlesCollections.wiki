@@ -504,3 +504,7 @@ echo done
 curl -X POST {url} -H "{header1}" -H "{header1}" -d ""
 curl -o a.html www.baidu.com
 ```
+58. Efcore query sql to viewmodel or dto
+```
+await IocManager.Instance.Resolve<QueryDbContext>().Query<JObject>().FromSql("select * from users").AsNoTracking().ToListAsync();
+```
