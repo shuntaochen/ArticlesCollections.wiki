@@ -508,3 +508,10 @@ curl -o a.html www.baidu.com
 ```
 await IocManager.Instance.Resolve<QueryDbContext>().Query<JObject>().FromSql("select * from users").AsNoTracking().ToListAsync();
 ```
+59. Mysql table or view definition clauses:
+```
+show tables;
+show columns from {tableName};
+descibe {viewOrTable};
+
+```
