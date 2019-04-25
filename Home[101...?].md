@@ -515,4 +515,4 @@ show columns from {tableName};
 descibe {viewOrTable};
 
 ```
-60.** AutoMapper Dto cannot have Interface type properties**
+60. **AutoMapper Dto cannot have Interface type properties**
