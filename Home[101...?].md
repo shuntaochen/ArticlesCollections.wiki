@@ -517,3 +517,4 @@ descibe {viewOrTable};
 ```
 60. **AutoMapper Dto cannot have Interface type properties**
 61. 3rd layer switcher explained [3rdLayerSwitcher](http://network.51cto.com/art/201711/558221.htm?utm_source=tuicool&utm_medium=referral)
+62. ExecuteNonquery returns -1 always, ExecuteScarlar returns first row first column as object like count(*)
