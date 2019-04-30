@@ -518,3 +518,4 @@ descibe {viewOrTable};
 60. **AutoMapper Dto cannot have Interface type properties**
 61. 3rd layer switcher explained [3rdLayerSwitcher](http://network.51cto.com/art/201711/558221.htm?utm_source=tuicool&utm_medium=referral)
 62. ExecuteNonquery returns -1 always, ExecuteScarlar returns first row first column as object like count(*)
+63. Today when I was running Exceptionless which used to run really well, I was getting no data, no exception thrown in Exceptionless, finally I noticed the server time was not right, it was 2015, when I correct the server time, the data came back, time on the server was reset by power failure yesterday, strange hardware or OS problem, I fixed it, trouble shooting is really an detective job!
