@@ -66,3 +66,4 @@
 67. How to use Cisco GNS emulator [Official](https://docs.gns3.com/1PvtRW5eAb8RJZ11maEYD9_aLY8kkdhgaMB0wPCz8a38/index.html) [GNS3](https://blog.51cto.com/skypegnu1/1547841) [GNS3ISO](https://sobek.su/)
 68. Working with MongoDB in .NET **[Series How](https://www.codementor.io/pmbanugo/working-with-mongodb-in-net-1-basics-g4frivcvz)**
 69. The MongoDB driver for .NET [MongoDriverDocumentation](http://mongodb.github.io/mongo-csharp-driver/2.7/getting_started/quick_tour/)
+70. Mysql Explained [Mysql Mechinism](https://blog.csdn.net/lemon89/article/details/51477497)
