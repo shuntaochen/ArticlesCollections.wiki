@@ -520,3 +520,4 @@ descibe {viewOrTable};
 62. ExecuteNonquery returns -1 always, ExecuteScarlar returns first row first column as object like count(*)
 63. Today when I was running Exceptionless which used to run really well, I was getting no data, no exception thrown in Exceptionless, finally I noticed the server time was not right, it was 2015, when I corrected the server time, the data came back, time on the server was reset by power failure yesterday, strange hardware or OS problem, I fixed it, trouble shooting is really a detective job!
 64. Unit testing aspnetboilerplate framework [Article](https://www.jianshu.com/p/4876599247d5) [Explained](https://www.cnblogs.com/zd1994/p/7705069.html)
+65. When initializing a DTO, to substitute child which has a parent, if validation is on parent, should avoid creating initial value for navigation property in child, i.e. should leave it null!!!Or else, validation won`t stop!
