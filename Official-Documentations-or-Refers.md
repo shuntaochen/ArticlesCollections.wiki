@@ -68,4 +68,5 @@
 69. The MongoDB driver for .NET [MongoDriverDocumentation](http://mongodb.github.io/mongo-csharp-driver/2.7/getting_started/quick_tour/)
 70. Mysql Explained [Mysql Mechinism](https://blog.csdn.net/lemon89/article/details/51477497)
 71. [MyFixGuideMIIX510](https://www.myfixguide.com/lenovo-miix-510-disassembly-and-ssd-ram-upgrade-options/)
+72. Attached some documentation on front-end on Tencent Cloud [DocsForElementUIMintUI.etc](https://cloud.tencent.com/developer/section/1489960)
 ### I find a digital badge platform [acclaim](https://www.youracclaim.com/)
