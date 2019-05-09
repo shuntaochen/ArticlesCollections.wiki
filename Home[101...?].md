@@ -523,3 +523,4 @@ descibe {viewOrTable};
 65. When initializing a DTO, to substitute child which has a parent, if validation is on parent, should avoid creating initial value for navigation property in child, i.e. should leave it null!!!Or else, validation won`t stop!As to automapper, just make sure every property has same name and type, just ignore the methods or functions!Creation of Dto is,
 initialize the List or Array, but to substitution children or parent, it depends.
 66. Make domain model constructor private, but still add domain events to constructor so that activator creates instance and triggers the event!
+67. Unit testing EF Core [InMemoryDbSqlite](https://docs.microsoft.com/en-us/ef/core/miscellaneous/testing/sqlite)
