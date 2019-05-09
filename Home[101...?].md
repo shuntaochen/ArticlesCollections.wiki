@@ -524,3 +524,4 @@ descibe {viewOrTable};
 initialize the List or Array, but to substitution children or parent, it depends.
 66. Make domain model constructor private, but still add domain events to constructor so that activator creates instance and triggers the event!
 67. Unit testing EF Core [InMemoryDbSqlite](https://docs.microsoft.com/en-us/ef/core/miscellaneous/testing/sqlite)
+68. Linux show file last modification time **ls -l --time-style=long-iso**
