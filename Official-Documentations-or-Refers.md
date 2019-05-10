@@ -70,4 +70,4 @@
 71. [MyFixGuideMIIX510](https://www.myfixguide.com/lenovo-miix-510-disassembly-and-ssd-ram-upgrade-options/)
 72. ***Attached some documentation on front-end on Tencent Cloud [DocsForElementUIMintUI.etc](https://cloud.tencent.com/developer/section/1489960)***
 ### I find a digital badge platform [acclaim](https://www.youracclaim.com/)
-73. [Cron expression](https://en.wikipedia.org/wiki/Cron#CRON_expression)   [Cron Generator](http://cron.qqe2.com/)
+73. [Cron expression](https://en.wikipedia.org/wiki/Cron#CRON_expression)   [Cron Generator](http://cron.qqe2.com/) [中文详解](https://www.cnblogs.com/javahr/p/8318728.html)
