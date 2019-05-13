@@ -526,3 +526,4 @@ initialize the List or Array, but to substitution children or parent, it depends
 67. Unit testing EF Core [InMemoryDbSqlite](https://docs.microsoft.com/en-us/ef/core/miscellaneous/testing/sqlite)
 68. Linux show file last modification time **ls -l --time-style=long-iso**
 69. Hangfire and Cron [Cron Expression](https://en.wikipedia.org/wiki/Cron#CRON_expression)
+70. Newer version or current version of ASPnetboilderplate only supports specifying http vers in Application method, no interface is needed, and specifying http verbs in application service interface makes no sense! Complex type must be past through anti-get methods.
