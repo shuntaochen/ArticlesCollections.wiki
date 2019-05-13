@@ -531,3 +531,12 @@ initialize the List or Array, but to substitution children or parent, it depends
 ```
 '@"^(\d+)[|](\d+)$"' for '23|34'
 ```
+72. Check whether crontab is executing jobs:
+```
+crontab -e
+* * * * * env > /tmp/env.output
+
+cat /tmp/env.output
+
+crontab -r
+```
