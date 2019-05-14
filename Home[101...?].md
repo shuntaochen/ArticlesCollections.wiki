@@ -545,4 +545,4 @@ crontab -r
 ```
 curl -X GET www.baidu.com -F "filepath" -H "a:2334" -d "{a:2}" -v
 ```
-74. 字符串替换技巧： string replacement trick ** echo $str|sed s/true/11/g **
+74. 字符串替换技巧： string replacement trick **echo $str|sed s/true/11/g**
