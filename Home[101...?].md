@@ -541,3 +541,7 @@ cat /tmp/env.output
 crontab -r
 ```
 73. Datetime string format options in C# [Datetime format string](https://docs.microsoft.com/zh-cn/dotnet/standard/base-types/custom-date-and-time-format-strings) [Github Doc](https://github.com/dotnet/docs.zh-cn/blob/live/docs/standard/base-types/custom-date-and-time-format-strings.md)
+74. curl complex usage
+```
+curl -X GET www.baidu.com -H "a:2334" -D "{a:2}" -v
+```
