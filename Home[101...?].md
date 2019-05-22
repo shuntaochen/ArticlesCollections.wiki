@@ -555,3 +555,10 @@ mv ~/Library/Containers/com.docker.docker/Data /mnt/docker
 
 ln -s /mnt/docker/Data ~/Library/Containers/com.docker.docker/Data
 ```
+76. Vs git client submit single or partial changes:
+```
+1. right click file or bunch
+2. add to temporary store
+3. submit temporary data
+4. sync
+```
