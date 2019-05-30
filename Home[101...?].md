@@ -562,3 +562,4 @@ ln -s /mnt/docker/Data ~/Library/Containers/com.docker.docker/Data
 3. submit temporary data
 4. sync
 ```
+77. AutoMapper by default can execute map between two objects of same type, but, if map is not configured, dest object is not modified.
