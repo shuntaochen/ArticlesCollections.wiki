@@ -563,3 +563,8 @@ ln -s /mnt/docker/Data ~/Library/Containers/com.docker.docker/Data
 4. sync
 ```
 77. AutoMapper by default can execute map between two objects of same type, but, if map is not configured, dest object is not modified.
+78. Visual Stuio customize code snippet
+```
+ctrl+k, ctrl+b or tools-> custom snippets
+open folder, and write new snippets following the samples
+```
