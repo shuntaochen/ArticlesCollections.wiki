@@ -568,3 +568,10 @@ ln -s /mnt/docker/Data ~/Library/Containers/com.docker.docker/Data
 ctrl+k, ctrl+b or tools-> custom snippets
 open folder, and write new snippets following the samples
 ```
+79. In vscode
+```
+press F1, then customize the snippets
+Folder path:
+Mac/Linux:  $HOME/.vscode/extensions/
+Windows: %USERPROFILE%\.vscode\extensions/
+```
