@@ -575,3 +575,4 @@ Folder path:
 Mac/Linux:  $HOME/.vscode/extensions/
 Windows: %USERPROFILE%\.vscode\extensions/
 ```
+80. Using ***npm link {packageName}*** to link npm packages locally
