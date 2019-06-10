@@ -577,3 +577,4 @@ Windows: %USERPROFILE%\.vscode\extensions/
 ```
 80. Using ***npm link {packageName}*** to link npm packages locally
 81. EF, to change column type of a table, must empty table data first
+82. JObject convert failure case: colname same with wrong datatype 
