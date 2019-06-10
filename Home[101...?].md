@@ -576,3 +576,4 @@ Mac/Linux:  $HOME/.vscode/extensions/
 Windows: %USERPROFILE%\.vscode\extensions/
 ```
 80. Using ***npm link {packageName}*** to link npm packages locally
+81. EF, to change column type of a table, must empty table data first
