@@ -75,3 +75,4 @@
 75. Spring [.IO](https://spring.io/guides)
 76. Hibernate [.ORG](http://hibernate.org/orm/documentation/5.4/)
 77. RabbitMq [zh-Hans](http://rabbitmq.mr-ping.com/tutorials_with_csharp/HelloWorld.html)
+78. GoLang [GoDoc](https://golang.google.cn/doc/)
