@@ -74,3 +74,4 @@
 74. [gutenberg classic e-books project](https://www.gutenberg.org/ebooks/41481)
 75. Spring [.IO](https://spring.io/guides)
 76. Hibernate [.ORG](http://hibernate.org/orm/documentation/5.4/)
+77. RabbitMq [zh-Hans](http://rabbitmq.mr-ping.com/tutorials_with_csharp/HelloWorld.html)
