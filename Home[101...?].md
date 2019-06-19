@@ -589,4 +589,4 @@ Windows: %USERPROFILE%\.vscode\extensions/
 
 ```
 85. Dotnet core migration error, the specified version is not installed solution:
-**Mark efcore project as start up project**
+**Mark efcore dbcontext project as start up project**
