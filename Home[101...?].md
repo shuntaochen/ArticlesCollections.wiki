@@ -579,3 +579,12 @@ Windows: %USERPROFILE%\.vscode\extensions/
 81. EF, to change column type of a table, must empty table data first
 82. JObject convert failure case: colname same with wrong datatype 
 83. **IPassivable** defines IsActive for entities
+84. EF Core discriminator to mark inherited class hierachy
+```
+//put to dbcontext on model creating
+            modelBuilder.Entity<WorkItemBase>()
+            .HasDiscriminator<string>("workitem_type")
+            .HasValue<WorkItem>("workitem")
+            .HasValue<WorkItemFinished>("workitemfinished");
+
+```
