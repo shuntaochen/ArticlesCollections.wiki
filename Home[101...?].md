@@ -590,3 +590,5 @@ Windows: %USERPROFILE%\.vscode\extensions/
 ```
 85. Dotnet core migration error, the specified version is not installed solution:
 **Mark efcore dbcontext project as start up project**
+
+86. Pure quey use no transaction to be performant
