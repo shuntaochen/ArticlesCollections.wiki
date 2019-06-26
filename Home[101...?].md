@@ -592,3 +592,11 @@ Windows: %USERPROFILE%\.vscode\extensions/
 **Mark efcore dbcontext project as start up project**
 
 86. Pure quey use no transaction to be performant
+87. Using JObject to clone, suddenly thought of:
+```
+//1. searilize to json
+//2. use string.clone()
+//3. desearialize to jobject
+//4. to object type
+WorkItem b = JObject.FromObject(JObject.FromObject(mi2).ToString().Clone()).ToObject<WorkItem>();
+```
