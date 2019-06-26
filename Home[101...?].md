@@ -592,7 +592,7 @@ Windows: %USERPROFILE%\.vscode\extensions/
 **Mark efcore dbcontext project as start up project**
 
 86. Pure quey use no transaction to be performant
-87. Using JObject to clone, suddenly thought of:
+87. Using JObject to clone, or direct implement ICloneable, suddenly thought of:
 ```
 //1. searilize to json
 //2. use string.clone()
