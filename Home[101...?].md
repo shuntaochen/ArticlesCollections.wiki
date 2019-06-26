@@ -599,5 +599,5 @@ Windows: %USERPROFILE%\.vscode\extensions/
 //3. desearialize to jobject
 //4. to object type
 WorkItem b = JObject.FromObject(JObject.FromObject(mi2).ToString().Clone()).ToObject<WorkItem>();
-WorkItem b = JObject.FromObject(mi2.Clone()).ToObject<WorkItem>();
+WorkItem b = JObject.FromObject(mi2).ToObject<WorkItem>();
 ```
