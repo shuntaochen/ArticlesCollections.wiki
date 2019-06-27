@@ -601,3 +601,4 @@ Windows: %USERPROFILE%\.vscode\extensions/
 WorkItem b = JObject.FromObject(JObject.FromObject(mi2).ToString().Clone()).ToObject<WorkItem>();
 WorkItem b = JObject.FromObject(mi2).ToObject<WorkItem>();
 ```
+88. EF spefify foreign key deletion strategy:**If foreign key field in sub model is required, ie. not null, the strategy would be Cascade, or else, if nullable foreign key field, deletion strategy is Restrict **
