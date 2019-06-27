@@ -615,6 +615,11 @@ body{
   display:flex;
   flex-wrap: wrap;
 }
+.top{
+  width:100%;
+  height:20px;
+  background:yellow;
+}
 .left{
   background:red;
   width:50px;
@@ -622,17 +627,20 @@ body{
 }
 .main{
   background:green;
-  width: calc(100% - 50px);
+  width: calc(100% - 100px);
   height:100px;
 }
-.clear{
-  clear: both;
+.right{
+  width:50px;
+  background:pink;
 }
 .bottom{
   width:100%;
   height:30px;
   background: blue;
 }
+<div class="top">
+</div>
 <div class="left">
   
 </div>
@@ -640,8 +648,10 @@ body{
 <div class="main">
 
 </div>
-<div class="clear">
+
+<div class="right">
 </div>
 <div class="bottom">
 </div>
+
 ```
