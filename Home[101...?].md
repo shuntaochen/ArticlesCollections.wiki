@@ -602,3 +602,46 @@ WorkItem b = JObject.FromObject(JObject.FromObject(mi2).ToString().Clone()).ToOb
 WorkItem b = JObject.FromObject(mi2).ToObject<WorkItem>();
 ```
 88. EF spefify foreign key deletion strategy: ** If foreign key field in sub model is required, ie. not null, the strategy would be Cascade, or else, if nullable foreign key field, deletion strategy is Restrict **
+89. flex-wrap attribute on container to enable new line
+```
+* {
+  margin: 0 auto;
+  font-family: Helvetica;
+}
+html {
+  background-color: #e9e9e9;
+}
+body{
+  display:flex;
+  flex-wrap: wrap;
+}
+.left{
+  background:red;
+  width:50px;
+  height:100px;
+}
+.main{
+  background:green;
+  width: calc(100% - 50px);
+  height:100px;
+}
+.clear{
+  clear: both;
+}
+.bottom{
+  width:100%;
+  height:30px;
+  background: blue;
+}
+<div class="left">
+  
+</div>
+
+<div class="main">
+
+</div>
+<div class="clear">
+</div>
+<div class="bottom">
+</div>
+```
