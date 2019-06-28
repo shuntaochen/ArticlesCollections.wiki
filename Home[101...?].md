@@ -655,3 +655,10 @@ body{
 </div>
 
 ```
+90. Use JObject Merge method to replace clone
+```
+            JObject a = JObject.FromObject(new { a = 2, b = 3, d = 5, e = 7 });
+            JObject b = JObject.FromObject(new { a = 2, b = 4, d = 6 });
+            JObject c = (JObject)a.DeepClone();
+            c.Merge(b);
+```
