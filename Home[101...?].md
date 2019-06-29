@@ -662,3 +662,4 @@ body{
             JObject c = (JObject)a.DeepClone();
             c.Merge(b);
 ```
+91. MAc view java_home: /usr/libexec/java_home -V, ~/.bash_profile edit, if permission denied error met with, see the hint, and correct the error: sample for mine once was, do not use semicolon;, but use colon:
