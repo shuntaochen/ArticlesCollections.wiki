@@ -77,3 +77,4 @@
 77. RabbitMq [zh-Hans](http://rabbitmq.mr-ping.com/tutorials_with_csharp/HelloWorld.html)
 78. GoLang [GoDoc](https://golang.google.cn/doc/) [zh-Hans](https://www.runoob.com/go/go-data-types.html) [Alter](http://c.biancheng.net/golang/)
 79. [FreeCodeCamp.org](https://www.freecodecamp.org/)
+80. [GormDoc](http://gorm.book.jasperxu.com/development.html#a)
