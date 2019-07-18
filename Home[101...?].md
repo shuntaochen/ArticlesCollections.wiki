@@ -672,5 +672,5 @@ body{
 94. Mysql backup whole database 
 ```
 present=`date +%Y%m%d%H%M%S`
-mysqldump -u{root} -p{passwd} --all-databases > all${present}.sql
+mysqldump -u{root} -p{passwd} {--all-databases}or{dbname} > all${present}.sql
 ```
