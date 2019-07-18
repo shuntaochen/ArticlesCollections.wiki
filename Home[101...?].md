@@ -663,3 +663,8 @@ body{
             c.Merge(b);
 ```
 91. MAc view java_home: /usr/libexec/java_home -V, ~/.bash_profile edit, if permission denied error met with, see the hint, and correct the error: sample for mine once was, do not use semicolon;, but use colon:
+92. Windows Notepad, append modification time after each edit:
+```
+.LOG
+//Just add above line to beginning of the txt file, and the date and time will be inserted automatically
+```
