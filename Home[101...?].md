@@ -668,3 +668,4 @@ body{
 .LOG
 //Just add above line to beginning of the txt file, and the date and time will be inserted automatically
 ```
+93. VMWare CentOs network bridge mode failure gainning IP address [Refresh networking configuration](https://jingyan.baidu.com/article/11c17a2ccb50c6f446e39dda.html)
