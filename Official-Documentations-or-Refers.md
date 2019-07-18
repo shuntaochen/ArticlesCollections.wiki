@@ -83,3 +83,4 @@
 83. [Complex Number](https://baike.baidu.com/item/%E5%A4%8D%E6%95%B0/254365?fr=aladdin)
 84. Asible + Jenkins etc[SomeRefs](https://www.linuxidc.com/Linux/2016-02/128652.htm)
 85. Using GitBook to write and serve structured books[Gitbook Setup](https://blog.csdn.net/lu_embedded/article/details/81100704)  && [Official](https://docs.gitbook.com/)
+86. [Cassandra NOSQL](https://www.w3cschool.cn/cassandra/)
