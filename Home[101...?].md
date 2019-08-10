@@ -674,4 +674,4 @@ body{
 present=`date +%Y%m%d%H%M%S`
 mysqldump -u{root} -p{passwd} {--all-databases}or{dbname} > all${present}.sql
 ```
-95. ES6 的Object.defineProperty 类似c#的get set 语法糖的用法。Using this method can audit changes to a property and trigger a watch method.
+95. ES5 的Object.defineProperty 类似c#的get set 语法糖的用法。Using this method can audit changes to a property and trigger a watch method.
