@@ -685,3 +685,17 @@ dns:
 8.8.8.8
 ```
 允许ping通过本地电脑：在防火墙中允许列表里勾选 “文件和打印机共享”
+98. VMWare 仅主机模式centos编辑网络配置连接外网， 在centos
+```
+su -
+ip addr# 查看当前使用的网络我的是ifcfg-ens33,下面的对应更改
+vi /etc/sysconfig/network-scripts/ifcfg-eth0  
+#在文件后面追加入IpDns相关信息,我本来的可能是dns没有设置
+IPADDR=192.168.9.4
+NETMASK=255.255.255.0
+GATEWAY=192.168.9.1
+DNS1=114.114.114.114
+DNS2=8.8.8.8
+#上面五行保存到该文件
+ping www.baidu.com #可以ping通
+```
