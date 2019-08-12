@@ -699,4 +699,11 @@ DNS2=8.8.8.8
 #上面五行保存到该文件
 ping www.baidu.com #可以ping通
 ```
-若想主机外面主机通信，还可以点右下角虚拟机网络图标，添加新网卡，使用桥接通信
+若想主机外面主机通信，还可以点右下角虚拟机网络图标，添加新网卡，使用桥接通信，双网卡模式配置
+```
+cp ifcfg-ens33 ifcfg-ens37 # 34不管用，37可以
+vi ifcfg-ens37
+#BOOTPROTO如果是dhcp则把它改为none或者static均可
+#名称的device都改掉，ip也改掉
+service network resart
+```
