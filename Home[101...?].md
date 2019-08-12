@@ -676,3 +676,12 @@ mysqldump -u{root} -p{passwd} {--all-databases}or{dbname} > all${present}.sql
 ```
 95. ES5 的Object.defineProperty 类似c#的get set 语法糖的用法。Using this method can audit changes to a property and trigger a watch method.
 96. Ansible [Common usage](https://blog.51cto.com/13858237/2163582)
+97. VMWare 设置仅主机模式，编辑子网192.168.9.0，需要在当前网络连接上共享中允许共享给主机网络vmnet0,虚拟机内部设置：
+```
+192.168.9.3
+192.168.9.1
+dns:
+114.114.114.114
+8.8.8.8
+```
+允许ping通过本地电脑：在防火墙中允许列表里勾选 “文件和打印机共享”
