@@ -704,6 +704,7 @@ ping www.baidu.com #可以ping通
 cp ifcfg-ens33 ifcfg-ens37 # 34不管用，37可以
 vi ifcfg-ens37
 #BOOTPROTO如果是dhcp则把它改为none或者static均可
-#名称的device都改掉，ip也改掉
+#名称的device都改掉，ip也改掉，为192.168.9.20
 service network resart
+#在本机上ping 192.168.9.20，可以ping通，在虚拟机上可以看到ip地址为ens37 192.168.9.20,理论上本地局域网的机器可以通过这块桥接的网卡连接到虚拟机
 ```
