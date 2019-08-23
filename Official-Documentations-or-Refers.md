@@ -84,3 +84,5 @@
 84. Asible + Jenkins etc[SomeRefs](https://www.linuxidc.com/Linux/2016-02/128652.htm)
 85. Using GitBook to write and serve structured books[Gitbook Setup](https://blog.csdn.net/lu_embedded/article/details/81100704)  && [Official](https://docs.gitbook.com/)
 86. [Cassandra NOSQL Doc By W3C](https://www.w3cschool.cn/cassandra/)
+87．Android UI tutorial [AndroidUI](https://www.w3cschool.cn/androidui/android-index.html)
+88. IOS UI [IOS UI Elements](https://www.runoob.com/ios/ios-ui.html)
