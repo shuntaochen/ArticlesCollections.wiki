@@ -6,3 +6,4 @@ vi /etc/sysconfig/network-scripts/ifcfg-ens33
 service network restart
 #if want to use dhcp and bridged network, should annotate all static ip related lines, and change bootproto to dhcp other than static, and also, device line is needed, at last restart network service
 ```
+2. 5 ways to deploy in Tomcat [Tomcat Deployment](https://blog.csdn.net/w405722907/article/details/80938804)
