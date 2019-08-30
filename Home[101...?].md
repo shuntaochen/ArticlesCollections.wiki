@@ -710,3 +710,11 @@ service network resart
 #在本机上ping 192.168.9.20，可以ping通，在虚拟机上可以看到ip地址为ens37 192.168.9.20,理论上本地局域网的机器可以通过这块桥接的网卡连接到虚拟机
 ```
 99. Centos modify hostname permantly: vi /etc/hostname, temperarily hostname {newname}
+100. linxu install .rpm packages
+```
+rpm -ivh {***}.rpm
+#for repeative install, add --replacepkgs
+#for legacy files, add --replacefiles
+#for lacking of dependencies, add --nodeps
+#to force install and ignore dependencies and file conflicts, add --force
+```
