@@ -13,3 +13,9 @@ rpm -ivh jdk1.8.rpm
 rpm -qa|grep jdk
 rpm -e java-1.7.0-openjdkx86_x64
 ```
+4. Start a script on boot
+```
+#1. write the .sh file and grant +x permission
+#2. append the absolute path to /etc/profile
+#3. reboot
+```
