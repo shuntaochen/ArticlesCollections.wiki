@@ -26,3 +26,5 @@ rpm -e java-1.7.0-openjdkx86_x64
 ```
 6. Vmware bridged network unable to access public network, make sure all other configurations are correct: shutdown firewall for public network in host machine windows defender. Other side reason, using another router to strengthen the signal, change to direct link to the router.
 7. Linux download and upload command： **scp**
+8. Centos yum dotnet core 2.2 [Microsoft]() rpm -Uvh ** -> yum install **
+9. Centos yum install mongodb: config yum repo.d-> yum install [Steps](https://my.oschina.net/soben/blog/2966991)
