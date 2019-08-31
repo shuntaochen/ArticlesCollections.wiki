@@ -19,3 +19,8 @@ rpm -e java-1.7.0-openjdkx86_x64
 #2. append the absolute path to /etc/profile
 #3. reboot
 ```
+5. Jenkins init not working in China: [Ref](https://www.jianshu.com/p/1e411d225186)
+```
+#1. replace to real url in: http://192.168.1.123:8081/pluginManager/advanced
+#2. change the update site address from https to http, ie. http://updates.jenkins.io/update-center.json
+```
