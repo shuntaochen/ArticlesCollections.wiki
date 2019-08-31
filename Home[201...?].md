@@ -28,3 +28,4 @@ rpm -e java-1.7.0-openjdkx86_x64
 7. Linux download and upload command： **scp**
 8. Centos yum dotnet core 2.2 [Microsoft]() rpm -Uvh ** -> yum install **
 9. Centos yum install mongodb: config yum repo.d-> yum install [Steps](https://my.oschina.net/soben/blog/2966991)
+10. Remove yum mongodb packages: ** 　yum erase $(rpm -qa | grep mongodb-org) **
