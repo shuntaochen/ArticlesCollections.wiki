@@ -25,3 +25,4 @@ rpm -e java-1.7.0-openjdkx86_x64
 #2. change the update site address from https to http, ie. http://updates.jenkins.io/update-center.json
 ```
 6. Vmware bridged network unable to access public network, make sure all other configurations are correct: shutdown firewall for public network in host machine windows defender. Other side reason, using another router to strengthen the signal, change to direct link to the router.
+7. Linux download and upload command： **scp**
