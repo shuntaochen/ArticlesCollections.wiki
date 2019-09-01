@@ -30,3 +30,8 @@ rpm -e java-1.7.0-openjdkx86_x64
 9. Centos yum install mongodb: config yum repo.d-> yum install [Steps](https://my.oschina.net/soben/blog/2966991)
 10. Remove yum mongodb packages: ** 　yum erase $(rpm -qa | grep mongodb-org) **
 11. Mongodb centos start failure: directly use mongod, see log, and find /data/db path not exist, mkdir -p /data/db, run the service again, OK
+12. Centos cannot install socat, reason: missing epel package, 
+```
+yum install -y epel
+yum install -y socat
+```
