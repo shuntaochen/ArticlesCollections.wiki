@@ -36,3 +36,4 @@ yum install -y epel
 yum install -y socat
 ```
 13. Rabbitmq enable management plugin: **rabbitmq-plugins enable rabbitmq_management**, add user **rabbitmqctl add_user admin password**, grant user to administrator group **rabbitmqctl set_user_tags admin administrator**
+14. service redisd/mongod/rabbitmq-server start/stop
