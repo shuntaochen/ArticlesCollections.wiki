@@ -37,7 +37,7 @@ yum install -y socat
 ```
 13. Rabbitmq enable management plugin: **rabbitmq-plugins enable rabbitmq_management**, add user **rabbitmqctl add_user admin password**, grant user to administrator group **rabbitmqctl set_user_tags admin administrator**
 14. service redisd/mongod/rabbitmq-server start/stop
-15. Mysql allow remote access:  ** create user 'root'@'%' identified by 'password'; GRANT ALL PRIVILEGES ON *.* TO 'root'@'%'; flush privileges;**
+15. Mysql allow remote access:  ** create user 'root'@'%' identified by 'password'; GRANT ALL PRIVILEGES ON \*.\* TO 'root'@'%'; flush privileges;**
 16. use yum-config-manager to switch in different jdk versions:
 ```
 # install tool
