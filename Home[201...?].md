@@ -65,3 +65,11 @@ ansible somemachine -m shell -a "/home/file1"
 yum install -y gpm*
 service gpm start
 ```
+22. create archive and use gzip to compress
+```
+tar -cvf src dest.tar.gz
+#decompress
+tar -zxvf dest.tar.gz
+#can view progress of percentage
+scp src dest
+```
