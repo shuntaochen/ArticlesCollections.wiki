@@ -50,3 +50,4 @@ java -version
 mvn -version
 ```
 17. Jenkins project git config, **use the http protocol  http/something.git**, the ssh one won't work.
+18. ssh-copy-id ~/.ssh/id_rsa root@somemachine
