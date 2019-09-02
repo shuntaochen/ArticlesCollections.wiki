@@ -49,3 +49,4 @@ update-alternatives --config java
 java -version
 mvn -version
 ```
+17. Jenkins project git config, **use http://something.git**, the ssh one won't work.
