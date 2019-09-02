@@ -51,7 +51,7 @@ mvn -version
 ```
 17. Jenkins project git config, **use the http protocol  http/something.git**, the ssh one won't work.
 18. ssh-copy-id ~/.ssh/id_rsa root@somemachine
-19. .sh file created on windows, if copied to linux, open vi filename, :, set ff=unit to change to correct file format, and : set ff to see current file format
+19. .sh file created on windows, if copied to linux, open vi filename, :, set ff=unit to change to correct file format, and : set ff to see current file format, in vscode, switch CRLF to LF of end of line sequence
 20. use of ansible
 ```
 ssh-copy-id ~/.ssh/id_rsa root@somemachine
