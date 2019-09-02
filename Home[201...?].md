@@ -40,6 +40,8 @@ yum install -y socat
 15. Mysql allow remote access:  **GRANT ALL PRIVILEGES ON *.* TO 'root'@'%'; flush privileges;**
 16. use yum-config-manager to switch in different jdk versions:
 ```
+# install tool
+yum install -y yum-utils
 yum-config-manager --enable epel-apache-maven
 yum -y install apache-maven
 # below command to show java version list, then choose the one we want to use, jdk1.8 for now
