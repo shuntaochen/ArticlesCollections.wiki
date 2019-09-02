@@ -60,3 +60,8 @@ vi /etc/ansible/hosts
 ansible somemachine -m copy -a "src=/home/file1 dest=/home/file1 mode=0755"
 ansible somemachine -m shell -a "/home/file1"
 ```
+21. Linux command line copy and paste:
+```
+yum install -y gpm*
+service gpm start
+```
