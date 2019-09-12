@@ -73,3 +73,4 @@ tar -zxvf dest.tar.gz
 #can view progress of percentage
 scp src dest
 ```
+23. Eclipse Mac, show key shortcuts: **Command+Shift+l**
