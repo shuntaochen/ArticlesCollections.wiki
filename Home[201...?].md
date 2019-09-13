@@ -74,3 +74,14 @@ tar -zxvf dest.tar.gz
 scp src dest
 ```
 23. Eclipse Mac, show key shortcuts: **Command+Shift+l**
+24. Nginx forward level2 domain name to port:
+```
+# in conf.d, add a new .conf file and add lines
+server {
+    listen 80;
+    server_name blog.caloch.cn;
+    location / {
+       proxy_pass http://127.0.0.1:5000;
+    }
+}
+```
