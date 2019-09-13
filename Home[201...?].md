@@ -85,3 +85,8 @@ server {
     }
 }
 ```
+25. yum install -y tomcat, should install tomcat-webapps and tomcat-admin-webapps
+```
+yum install -y tomcat
+yum install -y tomcat-webapps tomcat-admin-webapps
+```
