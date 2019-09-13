@@ -79,7 +79,7 @@ scp src dest
 # in conf.d, add a new .conf file and add lines
 server {
     listen 80;
-    server_name blog.caloch.cn;
+    server_name blog.caloch.cn article.caloch.cn;
     location / {
        proxy_pass http://127.0.0.1:5000;
     }
