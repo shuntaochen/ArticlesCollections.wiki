@@ -90,3 +90,16 @@ server {
 yum install -y tomcat
 yum install -y tomcat-webapps tomcat-admin-webapps
 ```
+26. Linux backup mysql and restore
+```
+#backup
+[root@obj mysql]# mysqldump -u root -p test>/home/bak/2015-09-10/test.sql
+Enter password: 123456
+#restore
+[root@obj root]# mysql -u root -p test < /home/bak/2015-09-10/test.sql
+Enter password:123456
+#restore.1
+test, use test;
+source /home/bak/2015-09-10/test.sql;
+```
+27. Mysql cluster, should install **mysql-cluster version**,mysql-cluster-gpl-7.5.6-linux-glibc2.5-x86_64.tar.gz
