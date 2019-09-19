@@ -87,3 +87,4 @@
 87．Android UI tutorial [AndroidUI](https://www.w3cschool.cn/androidui/android-index.html)
 88. IOS UI [IOS UI Elements](https://www.runoob.com/ios/ios-ui.html)
 89. HP DL360 Gen9 OS Installation[Ref](https://www.cz669.com/?id=103)
+90. Oracle OpenJDK [JavaOpenJdk](https://developers.redhat.com/products/openjdk/overview)
