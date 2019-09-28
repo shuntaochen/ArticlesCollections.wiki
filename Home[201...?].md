@@ -104,3 +104,4 @@ source /home/bak/2015-09-10/test.sql;
 ```
 27. Mysql cluster, should install **mysql-cluster version**,i.e.,mysql-cluster-gpl-7.5.6-linux-glibc2.5-x86_64.tar.gz
 28. Zentao backup: in UI, find backend-> data-> find the location, **use the ready backup files**!
+29. Using forever to keep protecting nodejs program, **forever start -l forever.log app.js**
