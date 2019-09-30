@@ -105,3 +105,7 @@ source /home/bak/2015-09-10/test.sql;
 27. Mysql cluster, should install **mysql-cluster version**,i.e.,mysql-cluster-gpl-7.5.6-linux-glibc2.5-x86_64.tar.gz
 28. Zentao backup: in UI, find backend-> data-> find the location, **use the ready backup files**!
 29. Using forever to keep protecting nodejs program, **cnpm install -g forever;  forever start -l forever.log app.js**
+30. CSS3 box-sizing: border-box explaination and digest
+```
+Originally the width of a div is the width of the content part of the div, border takes extra space that is not included in the width of the div, so, if the width of a div is set to 40%, the actual width the div takes is 40+2*border-width, and height calculates the same way; but if box-sizing:border-box is set on the div, the width now includes the width of the two borders, i.e. divwidth+2*border-width=40%.
+```
