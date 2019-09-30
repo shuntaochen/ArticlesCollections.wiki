@@ -107,5 +107,5 @@ source /home/bak/2015-09-10/test.sql;
 29. Using forever to keep protecting nodejs program, **cnpm install -g forever;  forever start -l forever.log app.js**
 30. CSS3 box-sizing: border-box explaination and digest
 ```
-Originally the width of a div is the width of the content part of the div, border takes extra space that is not included in the width of the div, so, if the width of a div is set to 40%, the actual width the div takes is 40+2*border-width, and height calculates the same way; but if box-sizing:border-box is set on the div, the width now includes the width of the two borders, i.e. divwidth+2*border-width=40%.
+Originally the width of a div is the width of the content part of the div, border takes extra space that is not included in the width of the div, so, if the width of a div is set to 40%, the actual width the div takes is 40+2*border-width, and height calculates the same way; but if box-sizing:border-box is set on the div, the width now includes the width of the two borders, i.e. divwidth+2*border-width+2*padding-leftright=40%.
 ```
