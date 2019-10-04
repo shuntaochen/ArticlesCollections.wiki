@@ -109,3 +109,7 @@ source /home/bak/2015-09-10/test.sql;
 ```
 Originally the width of a div is the width of the content part of the div, border takes extra space that is not included in the width of the div, so, if the width of a div is set to 40%, the actual width the div takes is 40+2*border-width, and height calculates the same way; but if box-sizing:border-box is set on the div, the width now includes the width of the two borders, i.e. divwidth+2*border-width+2*padding-leftright=40%.
 ```
+31. git push --force to force push even when working tree is behind remote, to solve the prolem of first push and set remote stream of branch
+```
+git push -u github master --force
+```
