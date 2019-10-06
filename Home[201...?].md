@@ -113,3 +113,4 @@ Originally the width of a div is the width of the content part of the div, borde
 ```
 git push -u github master --force
 ```
+32. Visual Studio use **Analyse->Performace Inspector or Alt+F2** to analyse app memory and CPU etc.
