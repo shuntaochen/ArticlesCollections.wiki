@@ -114,3 +114,5 @@ Originally the width of a div is the width of the content part of the div, borde
 git push -u github master --force
 ```
 32. Visual Studio use **Analyse->Performace Inspector or Alt+F2** to analyse app memory and CPU etc, to check and determine whether server still has enough memory to run the app.
+33. 递归层数太多造成的方法栈溢出，解决就是，把递归的方法体转移到外部另外一个方法，这样就可以把递归的层数分别入栈
+Recursion depth too deep causes stack overflow, the resolution is to move the method body of the recursion method to sub methods, so each run round of the recursion goes in and out of method stack and so will not cause stack overflow.
