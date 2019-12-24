@@ -117,7 +117,7 @@ git push -u github master --force
 33. 递归层数太多造成的方法栈溢出，解决就是，把递归的方法体转移到外部另外一个方法，这样就可以把递归的层数分别入栈
 Recursion depth too deep causes stack overflow, the resolution is to move the method body of the recursion method to sub methods, so each run round of the recursion goes in and out of method stack and so will not cause stack overflow.
 34. C# language unsafe code: first check **allow unsafe code** in project properties, then use unsafe methods. [Unsafe in C#](https://docs.microsoft.com/zh-cn/dotnet/csharp/language-reference/language-specification/unsafe-code)
-35. Win10 修改快捷方式箭头后点管理弹出没有程序关联
-···
+35. Win10 修改快捷方式箭头后点管理弹出没有程序关联此次解决的方法
+```
 1、WIN+R组合键，”运行“，输入regedit，打开注册表编辑器；2、定位到  Hkey_classes_root，找到 lnkfile， 新建”字符串值“，命名为 IsShortcut，数值数据空白就行
-···
+```
