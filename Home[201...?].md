@@ -121,3 +121,18 @@ Recursion depth too deep causes stack overflow, the resolution is to move the me
 ```
 1、WIN+R组合键，”运行“，输入regedit，打开注册表编辑器；2、定位到  Hkey_classes_root，找到 lnkfile， 新建”字符串值“，命名为 IsShortcut，数值数据空白就行
 ```
+36. Create and run java desktop program GUI, and use Jar output
+```
+1. add java module
+2. add gui form
+3. drag controls and give names
+4. go to code and ctrl+enter to generate form main
+5. edit run configuration: alter add, main class, use class path, 
+6. must specify module and class, and class must be in the module specified
+7. run the config and see the form running
+8. find in project out folder the output of the module
+9. press command+; to open project structure, in artifacts, select +, then jar, then from module with dependencies
+10. then fill in artifact main class and from module
+11. in toolbar intellij, select build artifact, then see project out folder and find in artifact the Jar file, 
+12, run the jar, or use java -jar artifactname.jar
+```
