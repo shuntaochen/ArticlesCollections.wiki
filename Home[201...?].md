@@ -140,4 +140,5 @@ Recursion depth too deep causes stack overflow, the resolution is to move the me
 ```
 mvn -v #show maven home and find in conf settings.xml, make change to localRepository
 #<localRepository>/Volumes/O/Libraries/mvn/repository</localRepository>
+mv ~/.m2/repository  /Volumes/O/Libraries/mvn/ #move original libs to dest
 ```
