@@ -136,3 +136,8 @@ Recursion depth too deep causes stack overflow, the resolution is to move the me
 11. in toolbar intellij, select build artifact, then see project out folder and find in artifact the Jar file, 
 12, run the jar, or use java -jar artifactname.jar
 ```
+37. Transfer my maven library to local:
+```
+mvn -v #show maven home and find in conf settings.xml, make change to localRepository
+#<localRepository>/Volumes/O/Libraries/mvn/repository</localRepository>
+```
