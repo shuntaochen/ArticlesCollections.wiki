@@ -142,3 +142,14 @@ mvn -v #show maven home and find in conf settings.xml, make change to localRepos
 #<localRepository>/Volumes/O/Libraries/mvn/repository</localRepository>
 mv ~/.m2/repository  /Volumes/O/Libraries/mvn/ #move original libs to dest
 ```
+38. Transfer my npm cache and prefix to local customize:
+```
+npm config list
+npm config get cache
+npm config get prefix
+npm config set cache /Volumes/O/Libraries/npm/cache
+npm config set prefix /Volumes/O/Libraries/npm/prefix
+npm cache clean -f
+npm cache verify
+mv ~/node_modules /Volumes/O/Libraries/npm/prefix
+```
