@@ -153,3 +153,7 @@ npm cache clean -f
 npm cache verify
 mv ~/node_modules /Volumes/O/Libraries/npm/prefix
 ```
+39. Using maven to get dependency
+```
+mvn dependency:get -DremoteRepositories=http://repo1.maven.org/maven2/ -DgroupId=junit -DartifactId=junit -Dversion=4.8.2
+```
