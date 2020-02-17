@@ -135,6 +135,7 @@ Recursion depth too deep causes stack overflow, the resolution is to move the me
 10. then fill in artifact main class and from module
 11. in toolbar intellij, select build artifact, then see project out folder and find in artifact the Jar file, 
 12, run the jar, or use java -jar artifactname.jar
+13. add dependencies to module: file-> project structure-> modules-> dependencies-> +-> add module dependency/ load from jar
 ```
 37. Transfer my maven library to local:
 ```
