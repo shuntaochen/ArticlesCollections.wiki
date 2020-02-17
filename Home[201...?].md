@@ -158,4 +158,3 @@ mv ~/node_modules /Volumes/O/Libraries/npm/prefix
 ```
 mvn dependency:get -DremoteRepositories=http://repo1.maven.org/maven2/ -DgroupId=junit -DartifactId=junit -Dversion=4.8.2
 ```
-40. Java referencing value type: use wrappers, i.e. Integer x=55; this passes the reference.
