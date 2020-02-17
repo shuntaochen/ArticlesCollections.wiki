@@ -158,3 +158,8 @@ mv ~/node_modules /Volumes/O/Libraries/npm/prefix
 ```
 mvn dependency:get -DremoteRepositories=http://repo1.maven.org/maven2/ -DgroupId=junit -DartifactId=junit -Dversion=4.8.2
 ```
+40. Java changing value type:
+```
+void change(Foo fo){fo.setState(23);}
+void main(){Foo fo=this; change(Fo);}
+```
