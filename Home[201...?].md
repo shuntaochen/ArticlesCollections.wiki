@@ -160,6 +160,7 @@ mvn dependency:get -DremoteRepositories=http://repo1.maven.org/maven2/ -DgroupId
 ```
 40. Java changing value type:
 ```
-void change(Foo fo){fo.setState(23);}
+void change1(){Foo.state=55;}//version 1 on static field
+void change(Foo fo){fo.setState(23);}//version 2 on object instance field by setter method
 void main(){Foo fo=this; change(Fo);}
 ```
