@@ -185,4 +185,6 @@ Command + -> /<-
 option + -> /<-
 option + delete
 Command + x
+Command + shift + z
+Command + z
 ```
