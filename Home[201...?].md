@@ -181,4 +181,8 @@ option + F8
 option + F7
 ctrl + shift + F
 shift + F6
+Command + -> /<-
+option + -> /<-
+option + delete
+Command + x
 ```
