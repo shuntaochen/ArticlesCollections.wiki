@@ -165,3 +165,12 @@ void change(Foo fo){fo.setState(23);}//version 2 on object instance field by set
 void main(){Foo fo=this; change(Fo);}
 ```
 41. IdeaJ: Invalid distribution source:11; To solve, press command+;, project structure, set language level to lambada and type annotations. Default shortcut for main method is **psvm**
+42. Idea keys:
+```
+option + Enter
+Ctrl + Enter
+Command + B
+Command + option + > / <
+Shift + F9
+Command + option + M
+```
