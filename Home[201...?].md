@@ -173,4 +173,8 @@ Command + B
 Command + option + > / <
 Shift + F9
 Command + option + M
+Command + F8
+F8
+F7
+Command + ;
 ```
