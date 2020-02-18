@@ -164,4 +164,4 @@ void change1(){Foo.state=55;}//version 1 on static field
 void change(Foo fo){fo.setState(23);}//version 2 on object instance field by setter method
 void main(){Foo fo=this; change(Fo);}
 ```
-41. IdeaJ: Invalid distribution source:11; To solve, press command+;, project structure, set language level to lambada and type annotations.
+41. IdeaJ: Invalid distribution source:11; To solve, press command+;, project structure, set language level to lambada and type annotations. Default shortcut for main method is **psvm**
