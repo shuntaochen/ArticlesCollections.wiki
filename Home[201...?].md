@@ -179,4 +179,5 @@ F7
 Command + ;
 option + F8
 option + F7
+ctrl + shift + F
 ```
