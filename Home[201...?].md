@@ -189,5 +189,5 @@ Command + shift + z
 Command + z
 Command + D
 option + shift + up/down
-Command + option + v
+Command + option + v  //mac
 ```
