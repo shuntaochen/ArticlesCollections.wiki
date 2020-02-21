@@ -192,4 +192,4 @@ option + shift + up/down
 Command + option + v  //mac
 ```
 
-43. Python matpltlib drawing trends and curves
+43. Python matpltlib drawing trends and curves [MatPltLib](https://www.runoob.com/numpy/numpy-matplotlib.html)
