@@ -191,3 +191,5 @@ Command + D
 option + shift + up/down
 Command + option + v  //mac
 ```
+
+43. Python matpltlib drawing trends and curves
