@@ -89,3 +89,4 @@
 89. HP DL360 Gen9 OS Installation[Ref](https://www.cz669.com/?id=103)
 90. Oracle OpenJDK [JavaOpenJdk](https://developers.redhat.com/products/openjdk/overview)
 91. Python Artificial Intelligence[AI in python](https://wiki.python.org/moin/PythonForArtificialIntelligence)
+92. [NuPy](https://www.runoob.com/numpy/numpy-matplotlib.html)
