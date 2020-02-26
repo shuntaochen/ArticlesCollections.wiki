@@ -196,3 +196,4 @@ Command + option + v  //mac
 44. Java Generic type restriction as type **Class<? extends Object> type **, generic type
  **class Message<E extends object>**
 45. Java Map interface and HashMap<> ""**Map<Class<? extends Message>,Channel> registry=new HashMap<>();**""
+46. Java Exception to throw: use extends RuntimeException can escape code check not handled exception.
