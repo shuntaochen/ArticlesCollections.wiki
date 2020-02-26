@@ -197,3 +197,12 @@ Command + option + v  //mac
  **class Message<E extends object>**
 45. Java Map interface and HashMap<> ""**Map<Class<? extends Message>,Channel> registry=new HashMap<>();**""
 46. Java Exception to throw: use extends RuntimeException can escape code check not handled exception.
+47. Initializing arraries in Java
+```
+int[] a=new int[]{1,2};//no num in square brackets!!
+int[] a1= {1,2};
+int[] a2=new int[2];
+a2[0]=0;
+a2[1]=2;//double the same
+```
+48. Using List<Integer>  **List<Integer> list=new ArrayList<>();**, type is declared in arg name, same with hashmap.
