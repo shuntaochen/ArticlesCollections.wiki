@@ -193,3 +193,4 @@ Command + option + v  //mac
 ```
 
 43. Python matpltlib drawing trends and curves [MatPltLib](https://www.runoob.com/numpy/numpy-matplotlib.html)
+44. Java Generic type restriction as type **Class<? extends Object> type **, generic type **class Message<E extends object>**
