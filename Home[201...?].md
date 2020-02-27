@@ -173,6 +173,7 @@ Command + B
 Command + option + > / <
 Shift + F9
 Command + option + M
+Command + Option + L
 Command + F8
 F8
 F7
