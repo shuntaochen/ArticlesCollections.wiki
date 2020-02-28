@@ -207,3 +207,12 @@ a2[0]=0;
 a2[1]=2;//double the same
 ```
 48. Using List<Integer>  **List<Integer> list=new ArrayList<>();**, type is declared in arg name, same with hashmap.
+49. Java threadPool:
+```
+ ExecutorService svc=Executors.newFixedThreadPool(Runtime.getRuntime().availableProcessors()*2);
+svc.submit(()->{
+Thread.sleep(2000);//try catch interrupted exception
+});
+if(!svc.isShutdown())
+svc.shutDown();
+```
