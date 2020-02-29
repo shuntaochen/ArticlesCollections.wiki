@@ -229,7 +229,7 @@ map(Person::getName).limit(10).skip(3).collect(Collectors.toList());
     long count = streamSupplier.get().filter(x -> "b".equals(x)).count();
     System.out.println(count);
 ```
-51. IdeaJ show all breakpoints **Command + Shift + F8**, reverse select first check mark, remove all
+51. IdeaJ show all breakpoints **Command + Shift + F8**, reverse select first checkbox, remove all
 ```
 //get current project root folder
 String rootDir=System.getProperty("user.dir");
