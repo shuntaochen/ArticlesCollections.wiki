@@ -216,3 +216,8 @@ Thread.sleep(2000);//try catch interrupted exception
 if(!svc.isShutdown())
 svc.shutDown();
 ```
+50. Java stream() api 
+```
+List<String> personList2 = persons.stream().
+map(Person::getName).limit(10).skip(3).collect(Collectors.toList());
+```
