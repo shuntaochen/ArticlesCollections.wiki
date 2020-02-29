@@ -220,4 +220,12 @@ svc.shutDown();
 ```
 List<String> personList2 = persons.stream().
 map(Person::getName).limit(10).skip(3).collect(Collectors.toList());
+//reuse a stream
+    String[] array = {"a", "b", "c", "d", "e"};
+    Supplier<Stream<String>> streamSupplier = () -> Stream.of(array);
+    //get new stream
+    streamSupplier.get().forEach(x-> System.out.println(x));
+    //get another new stream
+    long count = streamSupplier.get().filter(x -> "b".equals(x)).count();
+    System.out.println(count);
 ```
