@@ -237,4 +237,7 @@ String rootDir=System.getProperty("user.dir");
 52. Mac start mysql
 ```
 /usr/local/mysql/bin/mysql -u root -p
+alias /usr/local/mysql/bin/mysql
+#login use below line
+mysql -u root -p
 ```
