@@ -240,4 +240,7 @@ String rootDir=System.getProperty("user.dir");
 alias /usr/local/mysql/bin/mysql
 #login use below line
 mysql -u root -p
+#in mysql, to show version, use either line below
+status;
+select version();
 ```
