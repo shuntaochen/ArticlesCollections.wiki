@@ -234,3 +234,7 @@ map(Person::getName).limit(10).skip(3).collect(Collectors.toList());
 //get current project root folder
 String rootDir=System.getProperty("user.dir");
 ```
+52. Mac start mysql
+```
+/usr/local/mysql/bin/mysql -u root -p
+```
