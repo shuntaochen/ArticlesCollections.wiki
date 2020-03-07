@@ -244,3 +244,7 @@ mysql -u root -p
 status;
 select version();
 ```
+53. Mysql console select command output by format, using back slash G
+```
+select * from table1\G
+```
