@@ -248,3 +248,4 @@ select version();
 ```
 select * from table1\G
 ```
+54. Mac look up CPU info: **sysctl machdep.cpu**
