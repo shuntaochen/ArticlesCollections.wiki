@@ -249,3 +249,11 @@ select version();
 select * from table1\G
 ```
 54. Mac look up CPU info: **sysctl machdep.cpu**
+55. dotnet core specify version, use ** dotnet new global.json **, ** dotnet --list-sdks ** to see all installed, to be tested.
+```
+{  
+  "sdk": { 
+       "version": "2.1.302"
+  }
+}
+```
