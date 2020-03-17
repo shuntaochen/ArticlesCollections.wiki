@@ -257,3 +257,4 @@ select * from table1\G
   }
 }
 ```
+56. psql pgadmin一起使用管理PostgreSQL, \password test 可以为test设置密码, grant all privileges on db to user; 可以为用户添加数据库的权限. 
