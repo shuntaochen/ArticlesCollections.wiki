@@ -267,3 +267,11 @@ psql -d db1 -U userA -f /pathA/xxx.sql
 ```
 58. Task<string>.ConfigureAwait(false).GetAwaiter().GetResult(), task synchronization.
 59. Mac **top** to see all processes, and grep something.
+60. Mac using Jenkins and sys ssh key to publish to remote server without inputing password
+```
+7.Mac 上使用Jenkins要配置Jenkins  ssh key到远程不需要输入密码
+1.将本机~/.ssh所有Key拷贝到 ~/Users/Shared/Jenkins/.ssh 下面
+2.显示出id_rsa.pub里面的密钥
+3.将这个密钥添加到Jenkins, 添加凭据, 全局凭据,添加一些凭据里面,类型选择 ssh private key, 然后选择直接输入,在里面粘贴上这个key 的内容
+4.远程机器上如果已经添加了这个Key到信任列表里面,authorized_keys, 此时在mac本机上就可以使用scp 直接向远程拷贝文件了
+```
