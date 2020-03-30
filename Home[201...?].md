@@ -265,3 +265,5 @@ psql -d db1 -U userA
 #or 
 psql -d db1 -U userA -f /pathA/xxx.sql
 ```
+58. Task<string>.ConfigureAwait(false).GetAwaiter().GetResult(), task synchronization.
+59. Mac **top** to see all processes, and grep something.
