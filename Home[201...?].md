@@ -275,3 +275,19 @@ psql -d db1 -U userA -f /pathA/xxx.sql
 3.将这个密钥添加到Jenkins, 添加凭据, 全局凭据,添加一些凭据里面,类型选择 ssh private key, 然后选择直接输入,在里面粘贴上这个key 的内容
 4.远程机器上如果已经添加了这个Key到信任列表里面,authorized_keys, 此时在mac本机上就可以使用scp 直接向远程拷贝文件了
 ```
+
+61. Using **zip {zipname.zip} {filelist}**, **unzip {zipname.zip}** to compress files for transportation purpose.
+62. Setting up git remote repository
+```
+#creating a local git server repository using git init --bare, for clients, just clone the folder and push code!
+mkdir repo.git
+cd repo.git
+git init --bare  #this creates a git server repository
+pwd #show repo path
+#clients side
+git clone /Users/Mine/repo.git
+echo "Hello, first commit to server">> hello.txt
+git add *
+git commit -m "initial commit to client repo"
+git push
+```
