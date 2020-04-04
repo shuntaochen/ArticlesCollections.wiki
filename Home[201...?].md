@@ -294,3 +294,7 @@ git push
 
 63. Mac modify non-root user's password, using **sudo passwd jenkins**, and input password
 64. chmod 777, 0111-r w x- 4 2 1, owner + group + others
+65. To see all processes userlist in must-have-tty format
+```
+ps aux|grep dotetsite.dll |awk '{print $2}'
+```
