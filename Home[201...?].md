@@ -297,4 +297,6 @@ git push
 65. To see all processes userlist in must-have-tty format
 ```
 ps aux|grep dotetsite.dll |awk '{print $2}'
+#to kill a certain port
+kill $(netstat -anp|grep 5008|awk '{print $2}')
 ```
