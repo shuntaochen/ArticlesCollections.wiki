@@ -299,4 +299,7 @@ git push
 ps aux|grep dotetsite.dll |awk '{print $2}'
 #to kill a certain port
 kill $(netstat -anp|grep 5008|awk '{print $2}')
+#Directly use a process monitor tool like supervisorD/ forever / pm2
+forever start site1
+forever restart site2
 ```
