@@ -291,3 +291,5 @@ git add *
 git commit -m "initial commit to client repo"
 git push
 ```
+
+63. Mac modify non-root user's password, using **sudo passwd jenkins**, and input password
