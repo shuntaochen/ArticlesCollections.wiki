@@ -276,7 +276,7 @@ psql -d db1 -U userA -f /pathA/xxx.sql
 4.远程机器上如果已经添加了这个Key到信任列表里面,authorized_keys, 此时在mac本机上就可以使用scp 直接向远程拷贝文件了
 ```
 
-61. Using **zip {zipname.zip} {filelist}**, **unzip {zipname.zip}** to compress files for transportation purpose.
+61. Using **zip {zipname.zip} {filelist}**, **unzip -d {destDir} {zipname.zip}** to compress files for transportation purpose.
 62. Setting up git remote repository, [Git Setting up the Server](https://git-scm.com/book/en/v2/Git-on-the-Server-Setting-Up-the-Server)
 ```
 #creating a local git server repository using git init --bare, for clients, just clone the folder and push code!
