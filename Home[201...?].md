@@ -303,3 +303,4 @@ kill $(netstat -anp|grep 5008|awk '{print $2}')
 forever start site1
 forever restart site2
 ```
+66. XCode folder/unfold all code in file : **Command + Option + Shift + LeftArrow/RightArrow**, single function **Command + Option + LeftArrow/RightArrow**
