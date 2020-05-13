@@ -313,3 +313,4 @@ forever restart site2
 4. input csrutil disable
 5. reboot
 ```
+69. VSCode config XDEBUG for PHP: change the PHP.INI file and attache XDEBUG configurations enabled, then leave the default port 9000.
