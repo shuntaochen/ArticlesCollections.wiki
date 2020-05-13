@@ -305,3 +305,11 @@ forever restart site2
 ```
 66. XCode folder/unfold all code in file : **Command + Option + Shift + LeftArrow/RightArrow**, single function **Command + Option + LeftArrow/RightArrow**
 67. The **difference among Apache, Tomcat, Php**: Apache and Tomcat are both standalone web servers, but Tomcat can translate compiled Java binary, Apache can only interpret Html files, but, PHP is a module plugin of Apache that can translate PHP files, so can Tomcat be, so, need to specify different ports for them with different document root and configurations.
+68. Mac OSX, disable protection mode:
+```
+1. reboot computer
+2. press and hold command + R till progress bar shows, then enter recovery mode
+3. in recovery mode, select util-> console
+4. input csrutil disable
+5. reboot
+```
