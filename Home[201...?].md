@@ -324,4 +324,8 @@ forever restart site2
 72. Clang use sprintf to write formated number type to char array: **sprintf(charArray,"%ld",time()); %d, %ld, %lld= int, long, long long; %f, %lf = float, double;**; **return value void * means, the return num can be casted into other types;**, clang direct output string **printf("yes"), with only 1 argument;** 
 ```
  gcc main.c support.c //with no header file declared or written, directly compile the two code files, can use extern to reference global variables or methods in the other file
+#include <signal.h>
+#include <sys/socket.h>
+#include <netinet/in.h>
+#include <pthread.h>
 ```
