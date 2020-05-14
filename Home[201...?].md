@@ -314,4 +314,4 @@ forever restart site2
 5. reboot
 ```
 69. VSCode config XDEBUG for PHP: change the PHP.INI file and attache XDEBUG configurations enabled, then leave the default port 9000.
-70. Why \r is followed by \n: ** Because \r make the pointer return to the beginning of the line, and \n move the cursor to a new line. So, first return to beginning of line:) **
+70. Why \r is followed by \n: **Because \r make the pointer return to the beginning of the line, and \n move the cursor to a new line. So, first return to beginning of line:)**
