@@ -321,4 +321,7 @@ forever restart site2
 2. create task with label field same as relaunchtask field in launch.json
 3. in task.json, create task node, labeled with name in prelaunchtask filed, command filed use gcc, args, fill in "${file}", "-o", "${something}.out", "-g"}, problemMatcher fill in "$gcc"
 ```
-72. Clang use sprintf to write formated number type to char array: **sprintf(charArray,"%ld",time()); %d, %ld, %lld= int, long, long long; %f, %lf = float, double;**; **return value void * means, the return num can be casted into other types;**, clang direct output string **printf("yes"), with only 1 argument;**
+72. Clang use sprintf to write formated number type to char array: **sprintf(charArray,"%ld",time()); %d, %ld, %lld= int, long, long long; %f, %lf = float, double;**; **return value void * means, the return num can be casted into other types;**, clang direct output string **printf("yes"), with only 1 argument;** 
+```
+ gcc main.c support.c //with no header file declared or written, directly compile the two code files, can use extern to reference global variables or methods in the other file
+```
