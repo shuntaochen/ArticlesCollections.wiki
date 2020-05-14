@@ -315,3 +315,9 @@ forever restart site2
 ```
 69. VSCode config XDEBUG for PHP: change the PHP.INI file and attache XDEBUG configurations enabled, then leave the default port 9000.
 70. Why \r is followed by \n: **Because \r make the pointer return to the beginning of the line, and \n move the cursor to a new line. So, first return to beginning of line:)**
+71. Using VSCode to debug clang programs
+```
+1. create launch.json, add configuration, check program field, and prelaunchtask field
+2. create task with label field same as relaunchtask field in launch.json
+3. in task.json, create task node, labeled with name in prelaunchtask filed, command filed use gcc, args, fill in "${file}", "-o", "${something}.out", "-g"}, problemMatcher fill in "$gcc"
+```
