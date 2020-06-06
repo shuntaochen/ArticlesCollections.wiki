@@ -329,3 +329,19 @@ forever restart site2
 #include <netinet/in.h>
 #include <pthread.h>
 ```
+73. Configuring Apache on OSX adding a virtual directory
+```
+#1. find httpd.conf
+#2. edit it in finding <IfModule alias_module> , add below section
+<IfModule alias_module>
+Alias /lab "/Users/shuntaochen/lab" 
+<Directory "/Users/shuntaochen/lab"> 
+ 
+Options Indexes FollowSymLinks MultiViews ExecCGI
+AllowOverride all 
+Order allow,deny 
+Allow from all 
+DirectoryIndex default.php index.html index.php  
+</Directory> 
+</IfModule>
+```
