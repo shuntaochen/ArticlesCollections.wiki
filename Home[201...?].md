@@ -333,6 +333,7 @@ forever restart site2
 ```
 #1. find httpd.conf
 #2. edit it in finding <IfModule alias_module> , add below section
+#3. after done, apachectl restart to restart apache server
 <IfModule alias_module>
 Alias /lab "/Users/shuntaochen/lab" 
 <Directory "/Users/shuntaochen/lab"> 
