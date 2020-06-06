@@ -346,3 +346,8 @@ DirectoryIndex default.php index.html index.php
 </Directory> 
 </IfModule>
 ```
+
+74. Wordpress error establishing a database connection, [Topic](https://wordpress.org/support/topic/error-establishing-a-database-connection-912/)
+```
+#manually copy one wp-config.php to wordpress source folder, and change the configs 
+```
