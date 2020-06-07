@@ -358,3 +358,8 @@ rpm -Uvh https://mirror.webtatic.com/yum/el7/webtatic-release.rpm
 yum remove php-common -y  #移除系统自带的php-common
 yum install -y php72w php72w-opcache php72w-xml php72w-mcrypt php72w-gd php72w-devel php72w-mysql php72w-intl php72w-mbstring  #安装依赖包
 ```
+
+76. Using pm2
+```
+pm2 start "dotnet testwebapi.dll" --name testwebapi
+```
