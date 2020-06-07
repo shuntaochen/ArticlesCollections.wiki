@@ -362,4 +362,5 @@ yum install -y php72w php72w-opcache php72w-xml php72w-mcrypt php72w-gd php72w-d
 76. Using pm2
 ```
 pm2 start "dotnet testwebapi.dll" --name testwebapi
+pm2 logs testwebapi
 ```
