@@ -389,3 +389,8 @@ docker run -d --name nexus3 \
 sonatype/nexus3
 curl http://localhost:8081/
 ```
+
+79. Springboot throw exception,** org.springframework.context.annotation.Configuration.proxyBeanMethods() method null **, resolution: check maven packages that have below group, make sure they are the same version with the springboot-starter-parent package version!!
+```
+<groupId>org.springframework.boot</groupId>
+```
