@@ -364,3 +364,13 @@ yum install -y php72w php72w-opcache php72w-xml php72w-mcrypt php72w-gd php72w-d
 pm2 start "dotnet testwebapi.dll" --name testwebapi
 pm2 logs testwebapi
 ```
+77. Docker run mongodb with auth
+```
+docker run -itd --name mongo -p 27017:27017 mongo --auth
+$ docker exec -it mongo mongo admin
+# 创建一个名为 admin，密码为 123456 的用户。
+>  db.createUser({ user:'admin',pwd:'123456',roles:[ { role:'userAdminAnyDatabase', db: 'admin'}]});
+# 尝试使用上面创建的用户信息进行连接。
+> db.auth('admin', '123456')
+
+```
