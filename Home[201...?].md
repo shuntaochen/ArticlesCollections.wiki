@@ -374,3 +374,10 @@ $ docker exec -it mongo mongo admin
 > db.auth('admin', '123456')
 
 ```
+
+78. Using docker to host nexus for maven
+```
+docker pull sonatype/nexus3
+docker run -d -p 8081:8081 --name nexus sonatype/nexus3
+curl http://localhost:8081/
+```
