@@ -415,3 +415,4 @@ BiPredicate	BiPredicate<T, U>	接收T对象和U对象，返回boolean
 BiFunction	BiFunction<T, U, R>	接收T对象和U对象，返回R对象
 BinaryOperator	BinaryOperator< T >	接收两个T对象，返回T对象
 ```
+82. using static / import static in C#/Java, call static methods without prequisit class name.  
