@@ -394,3 +394,10 @@ curl http://localhost:8081/
 ```
 <groupId>org.springframework.boot</groupId>
 ```
+80. Annonymous Class and Annonymous Object in Java
+```
+//Anonymous Class
+new an interface without creating the concrete class~
+//Annonymous Object
+one object without assigning a variable name~
+```
