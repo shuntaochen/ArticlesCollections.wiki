@@ -420,4 +420,5 @@ BinaryOperator	BinaryOperator< T >	接收两个T对象，返回T对象
 ```
 #after B are all database names
 mysqldump -h127.0.0.1 -uroot -ppasswd  -B test mysql
+mysqldump -h115.159.155.208 -uroot -ppassword --databases mydb1 >~/data/backup/mydb106260944.sql
 ```
