@@ -439,3 +439,8 @@ mysqldump -h115.159.155.208 -uroot -ppassword --databases mydb1 >~/data/backup/m
         ssl_prefer_server_ciphers on;
 
 ```
+
+85. using git remote set-url to rebase URL of remote branch
+111
+git remote set-url origin git@gitee.com/calo.git
+111
