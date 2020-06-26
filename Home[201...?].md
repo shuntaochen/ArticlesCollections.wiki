@@ -441,6 +441,11 @@ mysqldump -h115.159.155.208 -uroot -ppassword --databases mydb1 >~/data/backup/m
 ```
 
 85. using git remote set-url to rebase URL of remote branch
-111
+```
 git remote set-url origin git@gitee.com/calo.git
-111
+```
+
+86. MySQL restore
+```
+mysql -uroot -p < ./cs_nopcommerce06260944.sql
+```
