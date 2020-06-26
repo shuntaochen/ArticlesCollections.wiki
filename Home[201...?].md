@@ -422,3 +422,20 @@ BinaryOperator	BinaryOperator< T >	接收两个T对象，返回T对象
 mysqldump -h127.0.0.1 -uroot -ppasswd  -B test mysql
 mysqldump -h115.159.155.208 -uroot -ppassword --databases mydb1 >~/data/backup/mydb106260944.sql
 ```
+84. Nginx SSL connection configured:
+```
+#config redirection on port 80
+    listen       80;
+    server_name  www.caloch.cn caloch.cn;
+    return 301 https://$server_name$request_uri;
+#config SSL Connection
+        server_name www.caloch.cn caloch.cn;
+        listen 443 ssl;
+        ssl_certificate  /home/Nginx/1_caloch.cn_bundle.crt;
+        ssl_certificate_key /home/Nginx/2_caloch.cn.key;
+        ssl_session_cache shared:SSL:1m;
+        ssl_session_timeout 5m;
+        ssl_ciphers HIGH:!aNULL:!MD5;
+        ssl_prefer_server_ciphers on;
+
+```
