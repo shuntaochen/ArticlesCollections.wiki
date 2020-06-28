@@ -449,3 +449,9 @@ git remote set-url origin git@gitee.com/calo.git
 ```
 mysql -uroot -p < ./cs_nopcommerce06260944.sql
 ```
+
+87. Nginx behind proxy_pass add header host in location section.
+```
+#below line notifies the app we are using the domain name other than the IP address that we set for proxy_pass, so app can use the header
+proxy_set_header Host $host;
+```
