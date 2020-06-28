@@ -454,4 +454,8 @@ mysql -uroot -p < ./cs_nopcommerce06260944.sql
 ```
 #below line notifies the app we are using the domain name other than the IP address that we set for proxy_pass, so app can use the header
 proxy_set_header Host $host;
+#add multi location section to proxy addresses
+location /wechat {
+   proxy_pass HTTP://www.baidu.com;
+}
 ```
