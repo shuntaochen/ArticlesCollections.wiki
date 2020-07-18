@@ -459,3 +459,13 @@ location /wechat {
    proxy_pass HTTP://www.baidu.com;
 }
 ```
+
+88.  CPP shorthand for calling constructors to create objects. 
+```
+The line
+
+QApplication app(argc, argv);
+creates a new instance of type QApplication and invokes the constructor of this class. In your example, the variable app now stores this instance. It is somewhat (semantically) a shorthand of this:
+
+QApplication app = QApplication(argc, argv);
+```
