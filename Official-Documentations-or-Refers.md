@@ -91,3 +91,4 @@
 91. Python Artificial Intelligence[AI in python](https://wiki.python.org/moin/PythonForArtificialIntelligence)
 92. [NuPy](https://www.runoob.com/numpy/numpy-matplotlib.html) [MatPltLib](https://matplotlib.org/tutorials/advanced/path_tutorial.html#sphx-glr-tutorials-advanced-path-tutorial-py)
 93. Replacement for mysql, PostgreSql **https://www.postgresql.org/**
+94. JNI [JNI Explained Demo](https://blog.csdn.net/dmw412724/article/details/81477546)
