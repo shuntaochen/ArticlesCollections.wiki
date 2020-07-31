@@ -469,3 +469,5 @@ creates a new instance of type QApplication and invokes the constructor of this 
 
 QApplication app = QApplication(argc, argv);
 ```
+
+89. C lang & equals ref in C#.
