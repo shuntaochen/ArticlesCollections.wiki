@@ -471,4 +471,4 @@ QApplication app = QApplication(argc, argv);
 ```
 
 89. C lang & equals ref in C#.
-90. c++ const is used to make previous thing not changed, const behind method signature makes the method not able to change members of the class.
+90. c++ const is used to make previous thing not changed, const behind method signature makes the method not able to change members of the class, but mutable type member field.
