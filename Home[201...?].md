@@ -476,3 +476,14 @@ QApplication app = QApplication(argc, argv);
 ```
 Trebuchet、Georgia、Times New Roman、Arial、Lucida
 ```
+
+92. Go class concept, *Worker means this method belongs to class Worker
+```
+func (w *Worker) work(done chan *Worker) {
+    for {
+        req := <-w.requests // get Request from balancer
+        req.c <- req.fn()   // call fn and send result
+        done <- w           // we've finished this request
+    }
+}
+```
