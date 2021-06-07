@@ -507,3 +507,52 @@ $@ 跟$*类似，但是可以当作数组用
 96. shell中使用 "$somevar" 尤其是在判断字符串相等中使用== ,!=, 如 "aa"== $somevar, 这样结果为 $somevar 可能中间有空格,会出现错误,因此需要加上"$somevar"
 
 97. new and make, reason and illustration [go中new和make为引用类型分配存储空间](https://www.cnblogs.com/kkbill/p/12540316.html)
+```
+new()
+
+该方法的参数要求传入一个类型，而不是一个值，它会申请一个该类型大小的内存空间，并会初始化为对应的零值，返回指向该内存空间的一个指针。如下：
+
+// The new built-in function allocates memory. The first argument is a type,
+// not a value, and the value returned is a pointer to a newly
+// allocated zero value of that type.
+func new(Type) *Type
+
+make()
+
+make也是用于内存分配，但是和new不同，它只用于slice、map和channel的内存创建，它返回的类型就是类型本身，而不是它们的指针类型。
+
+复制代码
+// The make built-in function allocates and initializes an object of type
+// slice, map, or chan (only). Like new, the first argument is a type, not a
+// value. Unlike new, make's return type is the same as the type of its
+// argument, not a pointer to it. The specification of the result depends on
+// the type:
+//    Slice: The size specifies the length. The capacity of the slice is
+//    equal to its length. A second integer argument may be provided to
+//    specify a different capacity; it must be no smaller than the
+//    length. For example, make([]int, 0, 10) allocates an underlying array
+//    of size 10 and returns a slice of length 0 and capacity 10 that is
+//    backed by this underlying array.
+//    Map: An empty map is allocated with enough space to hold the
+//    specified number of elements. The size may be omitted, in which case
+//    a small starting size is allocated.
+//    Channel: The channel's buffer is initialized with the specified
+//    buffer capacity. If zero, or the size is omitted, the channel is
+//    unbuffered.
+func make(t Type, size ...IntegerType) Type
+复制代码
+ 
+
+分类: Go语言基础
+标签: Go
+好文要顶 关注我 收藏该文  
+kkbill
+关注 - 2
+粉丝 - 20
++加关注
+00
+« 上一篇： Go语言中append()函数的源码实现在哪里？
+» 下一篇： Kubeedge实现原理
+posted @ 2020-03-21 17:25  kkbill  阅读(830)  评论(1)  编辑  收藏  举报
+
+```
