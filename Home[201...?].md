@@ -540,19 +540,6 @@ make也是用于内存分配，但是和new不同，它只用于slice、map和ch
 //    buffer capacity. If zero, or the size is omitted, the channel is
 //    unbuffered.
 func make(t Type, size ...IntegerType) Type
-复制代码
- 
 
-分类: Go语言基础
-标签: Go
-好文要顶 关注我 收藏该文  
-kkbill
-关注 - 2
-粉丝 - 20
-+加关注
-00
-« 上一篇： Go语言中append()函数的源码实现在哪里？
-» 下一篇： Kubeedge实现原理
-posted @ 2020-03-21 17:25  kkbill  阅读(830)  评论(1)  编辑  收藏  举报
 
 ```
