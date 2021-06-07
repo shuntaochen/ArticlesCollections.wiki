@@ -505,3 +505,5 @@ $@ 跟$*类似，但是可以当作数组用
 ```
 
 96. shell中使用 "$somevar" 尤其是在判断字符串相等中使用== ,!=, 如 "aa"== $somevar, 这样结果为 $somevar 可能中间有空格,会出现错误,因此需要加上"$somevar"
+
+97. new and make, reason and illustration [go中new和make为引用类型分配存储空间](https://www.cnblogs.com/kkbill/p/12540316.html)
