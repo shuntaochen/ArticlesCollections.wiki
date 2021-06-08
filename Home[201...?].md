@@ -543,3 +543,10 @@ func make(t Type, size ...IntegerType) Type
 
 
 ```
+
+98. send and receive only types of channel are used in declaration, to restrict method body channel usage
+
+```
+var request chan<- interface{} //this channel can only receive objects
+var response <-chan interface //this channel can only send objects
+```
