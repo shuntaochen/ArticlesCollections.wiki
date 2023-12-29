@@ -550,3 +550,6 @@ func make(t Type, size ...IntegerType) Type
 var request chan<- interface{} //this channel can only receive objects
 var response <-chan interface //this channel can only send objects
 ```
+
+99. align center for boxes row in div container, set container text-align:center, for cards, they display as 'display:inline-block', or use flex layout
+
