@@ -553,3 +553,13 @@ var response <-chan interface //this channel can only send objects
 
 99. align center for boxes row in div container, set container text-align:center, for cards, they display as 'display:inline-block', or use flex layout
 
+100. java connect to docker mysql Chinese unicode display corrupted:
+
+```
+#in mysql set, variables of character to utf8;
+show variables like 'character%';
+set character_set_client=utf8;
+set character_set_connection=utf8;
+#re-import .sql backupfile  
+mysql -uroot -p --default-character-set=utf8<backup.sql;
+```
